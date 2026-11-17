@@ -1,0 +1,31 @@
+{
+  "built_at_utc": "2026-11-10T05:29:33.565313+00:00",
+  "sdwa_snapshots": [
+    "2026Q3"
+  ],
+  "compliance_coverage_start": "2016-01-01",
+  "scope": "Active community water systems; nationwide. Geographic matches are candidates, not address-level proof.",
+  "sources": {
+    "sdwa": {
+      "url": "https://echo.epa.gov/files/echodownloads/SDWA_latest_downloads.zip",
+      "sha256": "4d92d5f46b423742d5fd608257dc63ef666a832d9211199c28434cd8f41dccb0",
+      "file": "SDWA_latest_downloads.zip"
+    },
+    "ucmr": {
+      "url": "https://www.epa.gov/system/files/other-files/2023-08/ucmr5-occurrence-data.zip",
+      "sha256": "313c88a247ab41c7e0c5da9487241a96f1cb03418c79db50261d6e4e74158f2a",
+      "file": "ucmr5-occurrence-data.zip"
+    }
+  },
+  "counts": {
+    "systems": 49342,
+    "areas": 106191,
+    "violations": 765550,
+    "actions": 2393235,
+    "samples": 1954793
+  },
+  "sample_dates": [
+    "2023-01-03",
+    "2026-06-17"
+  ]
+}

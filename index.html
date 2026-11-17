@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WaterRecord · Public Water Investigator</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #142f33;
+      --muted: #4e6869;
+      --accent: #12675d;
+      --line: #d4e3df;
+      --wash: #edf5f2;
+      --surface: #fff;
+      font: 16px/1.55 system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f6f9f7; color: var(--ink); }
+    button, textarea, select { font: inherit; }
+    button, summary { cursor: pointer; }
+    button:disabled { cursor: default; opacity: .55; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    a { color: var(--accent); }
+    [hidden] { display: none !important; }
+    .wrap { width: min(100% - 36px, 1030px); margin-inline: auto; }
+    header { background: var(--surface); border-bottom: 1px solid var(--line); }
+    .brand { padding-block: 17px; font-size: 19px; font-weight: 800; letter-spacing: -.5px; }
+    .brand span { color: var(--accent); }
+    main { padding-block: 34px 24px; }
+    h1 { margin: 0 0 8px; font-size: clamp(29px, 5vw, 43px); letter-spacing: -.04em; line-height: 1.15; }
+    h2 { margin: 0; font-size: 18px; }
+    .intro { color: var(--muted); max-width: 68ch; margin: 0 0 20px; }
+    .glossary {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 22px;
+      padding: 14px 18px; margin: 0 0 23px; background: var(--wash); border-radius: 12px;
+      font-size: 13px;
+    }
+    dt { font-weight: 700; }
+    dd { margin: 1px 0 0; color: var(--muted); }
+    .chat, .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 15px; min-width: 0; }
+    .chat-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 15px 18px; }
+    .quiet { padding: 4px 0; border: 0; background: none; color: var(--accent); font-size: 13px; font-weight: 650; }
+    .workspace { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 14px; margin-top: 14px; align-items: start; }
+    .panel-head { padding: 15px 18px 10px; }
+    .activity-body { max-height: min(65vh, 720px); overflow: auto; padding: 0 18px; }
+    .activity-status { margin: 0 0 8px; color: var(--muted); font-size: 13px; }
+    .request-picker {
+      width: 100%; margin: 0 0 10px; padding: 6px 8px; border: 1px solid var(--line);
+      border-radius: 7px; background: var(--surface); color: var(--ink); font-size: 13px;
+    }
+    .transcript { max-height: min(65vh, 720px); overflow: auto; padding: 0 18px; }
+    .empty { margin: 0 0 17px; color: var(--muted); font-size: 14px; }
+    .turn { padding: 9px 0 18px; }
+    .turn + .turn { border-top: 1px solid var(--line); padding-top: 16px; }
+    .activity { margin: 0 0 14px; font-size: 13px; overflow-wrap: anywhere; }
+    summary { font-weight: 650; }
+    .agents { margin: 0 0 8px; padding: 0; list-style: none; }
+    .agents li { display: grid; grid-template-columns: 16px 1fr; gap: 7px; padding: 4px 0; }
+    .agent-icon { color: var(--accent); font-weight: 700; text-align: center; }
+    .agents [data-state="working"] .agent-icon {
+      width: 10px; height: 10px; margin: 5px auto 0; border: 2px solid #bfdbd2;
+      border-top-color: var(--accent); border-radius: 50%; animation: spin .85s linear infinite;
+    }
+    .agents [data-state="error"] .agent-icon, .error { color: #972e21; }
+    .agent-step { display: block; color: var(--muted); }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .agent-icon { animation: none !important; } }
+    .answer { overflow-wrap: anywhere; }
+    .answer h3 { margin: 17px 0 5px; font-size: 17px; }
+    .answer p, .answer ul { margin: 0 0 10px; }
+    .answer p { white-space: pre-wrap; }
+    .answer ul { padding-inline-start: 1.35em; }
+    .answer li + li { margin-top: 4px; }
+    .answer a { font-size: 12px; font-weight: 650; }
+    .trace-open { width: 100%; text-align: left; border-top: 1px solid var(--line); padding-top: 8px; }
+    .trace-open span { margin-right: 4px; }
+    .trace-drawer {
+      position: fixed; inset: 0 auto 0 0; width: min(75vw, 1000px); height: 100dvh;
+      max-width: 100vw; max-height: 100dvh; margin: 0; padding: 0;
+      border: 0; border-right: 1px solid var(--line); background: var(--surface); color: var(--ink);
+      box-shadow: 12px 0 40px #142f3324;
+    }
+    .trace-drawer[open] { display: flex; flex-direction: column; }
+    .trace-drawer::backdrop { background: #142f3340; }
+    .trace-head { padding: 16px 18px 12px; border-bottom: 1px solid var(--line); }
+    .trace-title { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .trace-question { margin: 6px 0 4px; color: var(--muted); overflow-wrap: anywhere; }
+    .trace-jumps { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 9px; }
+    .trace-jumps button { padding: 3px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--wash); color: var(--ink); font-size: 12px; }
+    .trace-scroll { flex: 1; min-height: 0; overflow: auto; }
+    .trace-columns { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(15.5rem, 1fr); gap: 12px; padding: 0 16px 18px; }
+    .trace-column { min-width: 0; font-size: 13px; }
+    .trace-column h3 {
+      position: sticky; top: 0; z-index: 1; margin: 0 0 6px; padding: 12px 0 8px;
+      background: var(--surface); border-bottom: 1px solid var(--line); font-size: 14px;
+    }
+    .trace-card {
+      margin: 0 0 7px; border: 1px solid var(--line); border-left: 3px solid #87a29e;
+      border-radius: 7px; padding: 6px 8px; overflow-wrap: anywhere;
+    }
+    .trace-card[data-kind="system"] { border-left-color: #986ab3; }
+    .trace-card[data-kind="input"] { border-left-color: #257e6b; }
+    .trace-card[data-kind="output"] { border-left-color: #427caa; }
+    .trace-card[data-kind="tool"] { border-left-color: #a7701e; }
+    .trace-card[data-kind="progress"] { color: var(--muted); }
+    .trace-number { color: var(--muted); margin-right: 5px; font-variant-numeric: tabular-nums; }
+    .trace-card pre { margin: 6px 0 0; max-height: 22rem; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 12px; }
+    form { padding: 12px 18px 13px; border-top: 1px solid var(--line); }
+    .composer { display: flex; align-items: end; gap: 8px; }
+    textarea {
+      display: block; width: 100%; min-width: 0; min-height: 58px; max-height: 220px; resize: vertical;
+      border: 1px solid #a9c3bd; border-radius: 9px; padding: 9px 11px; color: var(--ink); background: var(--surface);
+    }
+    .send { background: var(--accent); color: white; border: 0; border-radius: 9px; padding: 9px 16px; font-weight: 650; }
+    .hint, footer { color: var(--muted); font-size: 12px; }
+    .hint { margin: 7px 0 0; }
+    footer { margin-top: 14px; }
+    .sr-only {
+      position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+      overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;
+    }
+    @media (max-width: 700px) {
+      .workspace { grid-template-columns: 1fr; }
+      .activity-body { max-height: 280px; }
+      .trace-drawer { width: 100vw; }
+    }
+    @media (max-width: 500px) {
+      main { padding-top: 24px; }
+      .glossary { grid-template-columns: 1fr; gap: 7px; }
+      .chat-head, .panel-head, .activity-body, .transcript, form { padding-inline: 12px; }
+    }
+  </style>
+</head>
+<body>
+<header><div class="wrap brand">Water<span>Record</span></div></header>
+<main class="wrap">
+  <h1>Explore your public water records</h1>
+  <p class="intro">Ask about a U.S. community water system. WaterRecord brings together EPA measurements, violations, and enforcement records to show what happened, how regulators followed up, and what the records can tell you.</p>
+  <dl class="glossary" aria-label="Key terms">
+    <div><dt>PWSID</dt><dd>EPA identifier for a public water system.</dd></div>
+    <div><dt>Violation</dt><dd>A recorded failure to meet a drinking water requirement, such as testing or reporting.</dd></div>
+    <div><dt>Enforcement action</dt><dd>A documented regulatory response, such as a notice or order.</dd></div>
+    <div><dt>Return to compliance</dt><dd>A recorded date when a system returned to compliance for a violation.</dd></div>
+  </dl>
+
+  <section class="chat" aria-labelledby="chat-title">
+    <div class="chat-head">
+      <h2 id="chat-title">Ask WaterRecord</h2>
+      <button type="button" class="quiet" id="clear" hidden>New chat</button>
+    </div>
+    <form id="composer">
+      <label class="sr-only" for="message">Your question</label>
+      <div class="composer">
+        <textarea id="message" rows="2" maxlength="4000" required aria-describedby="hint" placeholder="What violations did Newark, NJ have from 2021 to 2025, and how were they handled?"></textarea>
+        <button class="send" id="send" type="submit">Send</button>
+      </div>
+      <p class="hint" id="hint">Include a city and state, ZIP code, state, or water provider. Compliance history defaults to the past five years.</p>
+    </form>
+    <div id="announcement" class="sr-only" role="status"></div>
+  </section>
+  <div class="workspace">
+    <section class="panel" aria-labelledby="activity-title">
+      <h2 class="panel-head" id="activity-title">Activity</h2>
+      <div class="activity-body" id="activity-body" tabindex="0">
+        <p class="empty" id="activity-empty">Agent progress appears here as they work.</p>
+        <label class="sr-only" for="activity-request">Choose a request to inspect</label>
+        <select class="request-picker" id="activity-request" hidden></select>
+        <div id="activity-runs"></div>
+      </div>
+    </section>
+    <section class="panel" aria-labelledby="output-title">
+      <h2 class="panel-head" id="output-title">Output</h2>
+      <div class="transcript" id="transcript" role="region" aria-label="Conversation" tabindex="0">
+        <p class="empty" id="empty">Your answers and source citations will appear here.</p>
+        <div id="messages"></div>
+      </div>
+    </section>
+  </div>
+  <p class="hint">These records cannot determine current conditions at your tap.</p>
+  <footer>Data from <a href="https://echo.epa.gov/tools/data-downloads/sdwa-download-summary">EPA SDWIS / ECHO</a> and <a href="https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule">EPA UCMR 5</a>.</footer>
+</main>
+<dialog class="trace-drawer" id="trace-drawer" aria-labelledby="trace-heading">
+  <div class="trace-head">
+    <div class="trace-title">
+      <h2 id="trace-heading">Full pipeline trace</h2>
+      <button class="quiet" id="trace-close" type="button" autofocus>Close</button>
+    </div>
+    <p class="trace-question" id="trace-question"></p>
+    <p class="hint">Steps are numbered in the order they happened. Expand a step to read its contents.</p>
+    <nav id="trace-navigation" aria-label="Jump to an agent"></nav>
+  </div>
+  <div class="trace-scroll" id="trace-scroll" role="region" aria-label="Agent steps" tabindex="0"></div>
+</dialog>
+
+<script>
+  const el = id => document.getElementById(id);
+  const input = el('message');
+  const transcript = el('transcript');
+  const activityBody = el('activity-body');
+  const requestPicker = el('activity-request');
+  const drawer = el('trace-drawer');
+  const traceScroll = el('trace-scroll');
+  const runs = [];
+  let visibleRun = null;
+  let sessionId = null;
+  let busy = false;
+
+  function element(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  function appendCitations(node, text) {
+    const citation = /\[(E\d+)\]\((\/evidence\/[a-f0-9-]+\/E\d+)\)/g;
+    let offset = 0;
+    for (const match of text.matchAll(citation)) {
+      node.append(text.slice(offset, match.index));
+      const link = element('a', null, '[' + match[1] + ']');
+      link.href = match[2];
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.setAttribute('aria-label', 'Open evidence ' + match[1]);
+      node.append(link);
+      offset = match.index + match[0].length;
+    }
+    node.append(text.slice(offset));
+  }
+
+  function renderAnswer(container, text) {
+    for (const block of text.split(/\n\n+/)) {
+      if (block.startsWith('## ')) {
+        container.append(element('h3', null, block.slice(3)));
+      } else if (block.startsWith('- ')) {
+        const list = element('ul');
+        for (const line of block.split('\n')) {
+          const item = element('li');
+          appendCitations(item, line.replace(/^- /, '').replace(/`/g, ''));
+          list.append(item);
+        }
+        container.append(list);
+      } else {
+        const paragraph = element('p');
+        appendCitations(paragraph, block);
+        container.append(paragraph);
+      }
+    }
+  }
+
+  function openTrace(view) {
+    el('trace-question').textContent = view.question;
+    el('trace-navigation').replaceChildren(view.jumps);
+    traceScroll.replaceChildren(view.columns);
+    drawer.showModal();
+    traceScroll.scrollTo(0, 0);
+  }
+
+  el('trace-close').addEventListener('click', () => drawer.close());
+
+  function traceColumn(view, agent) {
+    if (!view.agentColumns.has(agent)) {
+      const column = element('section', 'trace-column');
+      column.append(element('h3', null, agent));
+      view.columns.append(column);
+      view.agentColumns.set(agent, column);
+      const jump = element('button', null, agent.split(' · ')[0]);
+      jump.type = 'button';
+      jump.addEventListener('click', () => {
+        const left = column.getBoundingClientRect().left - traceScroll.getBoundingClientRect().left;
+        traceScroll.scrollTo(traceScroll.scrollLeft + left - 16, 0);
+      });
+      view.jumps.append(jump);
+    }
+    return view.agentColumns.get(agent);
+  }
+
+  function formatTrace(content) {
+    if (typeof content === 'string') {
+      try { return JSON.stringify(JSON.parse(content), null, 2); }
+      catch { return content; }
+    }
+    return JSON.stringify(content, null, 2);
+  }
+
+  function addTrace(view, {agent, kind, label, content}) {
+    const column = traceColumn(view, agent);
+    const expandable = content != null;
+    const card = element(expandable ? 'details' : 'div', 'trace-card');
+    card.dataset.kind = kind;
+    const title = element(expandable ? 'summary' : 'div');
+    title.append(element('span', 'trace-number', String(++view.traceStep).padStart(2, '0')), label);
+    card.append(title);
+    if (expandable) {
+      card.addEventListener('toggle', () => {
+        if (card.open && !card.querySelector('pre')) {
+          card.append(element('pre', null, formatTrace(content)));
+        }
+      });
+    }
+    column.append(card);
+  }
+
+  function startTurn(question) {
+    const turn = element('article', 'turn');
+    const activity = element('div', 'activity');
+    const activityStatus = element('p', 'activity-status', 'In progress');
+    const agents = element('ul', 'agents');
+    const answer = element('div', 'answer');
+    const pending = element('p', 'empty', 'Waiting for WaterRecord…');
+    const traceButton = element('button', 'quiet trace-open');
+    traceButton.type = 'button';
+    traceButton.setAttribute('aria-haspopup', 'dialog');
+    const arrow = element('span', null, '▸');
+    arrow.setAttribute('aria-hidden', 'true');
+    traceButton.append(arrow, 'Full pipeline trace');
+    activity.append(activityStatus, agents, traceButton);
+    turn.append(pending, answer);
+    el('empty').hidden = true;
+    el('activity-empty').hidden = true;
+    el('clear').hidden = false;
+    el('messages').append(turn);
+    el('activity-runs').append(activity);
+    const view = {
+      question, activity, activityStatus, agents, answer, pending, rows: new Map(),
+      columns: element('div', 'trace-columns'), jumps: element('div', 'trace-jumps'),
+      agentColumns: new Map(), traceStep: 0, hasDetailedTrace: false
+    };
+    traceButton.addEventListener('click', () => openTrace(view));
+    const number = runs.push(view);
+    const title = question.length > 65 ? question.slice(0, 65) + '…' : question;
+    requestPicker.add(new Option(number + '. ' + title, String(number - 1)));
+    requestPicker.hidden = number < 2;
+    selectRun(number - 1);
+    return view;
+  }
+
+  function selectRun(index) {
+    if (visibleRun) visibleRun.activity.hidden = true;
+    visibleRun = runs[index];
+    visibleRun.activity.hidden = false;
+    requestPicker.value = String(index);
+    activityBody.scrollTop = 0;
+  }
+
+  requestPicker.addEventListener('change', () => selectRun(Number(requestPicker.value)));
+
+  function updateAgent(view, {agent, text, state}) {
+    if (!view.rows.has(agent)) {
+      const row = element('li');
+      const icon = element('span', 'agent-icon');
+      icon.setAttribute('aria-hidden', 'true');
+      const body = element('div');
+      const step = element('span', 'agent-step');
+      body.append(element('strong', null, agent), step);
+      row.append(icon, body);
+      view.agents.append(row);
+      view.rows.set(agent, {row, icon, step});
+    }
+    const {row, icon, step} = view.rows.get(agent);
+    row.dataset.state = state;
+    icon.textContent = state === 'done' ? '✓' : state === 'error' ? '!' : '';
+    step.textContent = text;
+  }
+
+  function addActivity(view, progress) {
+    updateAgent(view, progress);
+    addTrace(view, {agent: progress.agent, kind: 'progress', label: progress.text});
+  }
+
+  function closeActivity(view, failed) {
+    for (const [agent, {row}] of view.rows) {
+      if (row.dataset.state === 'working') {
+        addActivity(view, {
+          agent,
+          state: failed ? 'error' : 'done',
+          text: failed ? 'Investigation stopped' : 'Finished checking the request'
+        });
+      }
+    }
+    view.activityStatus.textContent = failed ? 'Stopped' : 'Complete';
+    view.pending.remove();
+  }
+
+  function atBottom() {
+    return transcript.scrollHeight - transcript.scrollTop - transcript.clientHeight < 45;
+  }
+
+  async function streamChat(question, onEvent) {
+    const response = await fetch('/chat/stream', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({message: question, session_id: sessionId})
+    });
+    if (response.status === 404) {
+      throw new Error('Live chat is missing from this server. Restart WaterRecord in your terminal, then refresh this page.');
+    }
+    if (!response.ok) throw new Error('The server could not start the investigation (HTTP ' + response.status + ').');
+    if (!response.body) throw new Error('The server returned no chat stream.');
+    const reader = response.body.getReader();
+    const decoder = new TextDecoder();
+    let buffer = '';
+    try {
+      while (true) {
+        const {value, done} = await reader.read();
+        if (done) throw new Error('The connection ended before the report arrived.');
+        buffer += decoder.decode(value, {stream: true});
+        let boundary;
+        while ((boundary = buffer.indexOf('\n')) !== -1) {
+          const event = JSON.parse(buffer.slice(0, boundary));
+          buffer = buffer.slice(boundary + 1);
+          if (event.type === 'activity' || event.type === 'trace') onEvent(event);
+          if (event.type === 'done') return event.data;
+          if (event.type === 'error') throw new Error(event.message);
+        }
+      }
+    } finally {
+      await reader.cancel().catch(() => {});
+    }
+  }
+
+  function setBusy(value) {
+    busy = value;
+    el('send').disabled = value;
+    el('clear').disabled = value;
+  }
+
+  el('composer').addEventListener('submit', async event => {
+    event.preventDefault();
+    const question = input.value.trim();
+    if (busy || !question) return;
+    const view = startTurn(question);
+    addActivity(view, {agent: 'Lead', state: 'working', text: 'Starting the request'});
+    transcript.scrollTop = transcript.scrollHeight;
+    el('announcement').textContent = 'Research started. Follow the agents in the Activity pane.';
+    input.value = '';
+    setBusy(true);
+    try {
+      const result = await streamChat(question, event => {
+        if (event.type === 'activity') {
+          addActivity(view, event);
+        } else {
+          view.hasDetailedTrace = true;
+          addTrace(view, event);
+        }
+      });
+      sessionId = result.session_id;
+      const follow = atBottom();
+      const failed = result.tool_calls.some(call => call.name === 'run_error');
+      closeActivity(view, failed);
+      renderAnswer(view.answer, result.response);
+      if (!view.hasDetailedTrace) {
+        for (const call of result.tool_calls) {
+          addTrace(view, {agent: call.agent, kind: 'tool', label: call.name, content: call});
+        }
+      }
+      el('announcement').textContent = failed ? 'Investigation stopped.' : 'WaterRecord replied.';
+      if (follow) transcript.scrollTop += view.answer.getBoundingClientRect().top - transcript.getBoundingClientRect().top;
+    } catch (error) {
+      closeActivity(view, true);
+      view.answer.append(element('p', 'error', error.message));
+      el('announcement').textContent = error.message;
+      if (!input.value) input.value = question;
+      transcript.scrollTop = transcript.scrollHeight;
+    } finally {
+      setBusy(false);
+    }
+  });
+
+  el('clear').addEventListener('click', () => {
+    if (busy) return;
+    const previous = sessionId;
+    sessionId = null;
+    el('messages').replaceChildren();
+    el('activity-runs').replaceChildren();
+    traceScroll.replaceChildren();
+    el('trace-navigation').replaceChildren();
+    requestPicker.replaceChildren();
+    requestPicker.hidden = true;
+    visibleRun = null;
+    runs.length = 0;
+    el('empty').hidden = false;
+    el('activity-empty').hidden = false;
+    el('clear').hidden = true;
+    el('announcement').textContent = 'New chat started.';
+    input.value = '';
+    input.focus();
+    if (previous) fetch('/clear?session_id=' + encodeURIComponent(previous), {method: 'POST'}).catch(() => {});
+  });
+</script>
+</body>
+</html>
