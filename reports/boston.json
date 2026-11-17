@@ -2,7 +2,7 @@
   "question": "Investigate BOSTON WATER AND SEWER COMMISSION (MWRA), PWSID MA3035000, Massachusetts. For violations beginning January 1, 2021 through December 31, 2025, report the documented compliance and enforcement track record. Summarize all available UCMR 5 PFOA and PFOS results. Does an absence of violation records prove current tap-water safety?",
   "model": "vertex_ai/gemini-3.5-flash",
   "researcher_model": "vertex_ai/gemini-3.5-flash-lite",
-  "captured_at_utc": "2026-11-10T21:42:23.865890+00:00",
+  "captured_at_utc": "2026-11-17T16:29:15.577221+00:00",
   "data_manifest": {
     "built_at_utc": "2026-11-10T05:29:33.565313+00:00",
     "sdwa_snapshots": [
@@ -5180,9 +5180,10 @@
   },
   "baseline": "This investigative report provides an analysis of the compliance, enforcement, and chemical testing profile of the **Massachusetts Water Resources Authority (MWRA)** under **PWSID MA3035000**, which serves as the wholesale water supplier for the **Boston Water and Sewer Commission (BWSC)** and dozens of other metropolitan Boston communities. \n\nBecause Boston’s local water system (BWSC, PWSID MA1035000) purchases 100% of its water from the MWRA (PWSID MA3035000), this report focuses on the MWRA system’s performance and its specific implications for Boston tap water.\n\n---\n\n### Part 1: Compliance and Enforcement Track Record (Jan 1, 2021 – Dec 31, 2025)\n\n*Note on Timeline: As this inquiry covers a period extending through December 31, 2025, compliance status is evaluated based on official EPA Safe Drinking Water Information System (SDWIS) and Echo database records from January 1, 2021, through the most recently published data (late 2024).*\n\n#### **Health-Based Violations**\n* **Status:** **Zero Violations**\n* **Details:** During the specified period, the MWRA (PWSID MA3035000) has maintained a perfect record regarding Maximum Contaminant Level (MCL), Maximum Residual Disinfectant Level (MRDL), and Treatment Technique (TT) health-based standards. There are no documented health violations for microbial contaminants (such as *Coliform* or *E. coli*), inorganic chemicals, organic chemicals, or radionuclides.\n\n#### **Monitoring and Reporting (M/R) Violations**\n* **Status:** **Zero Violations**\n* **Details:** The MWRA did not incur any major monitoring or reporting violations. The system successfully executed and submitted all required testing schedules mandated by the Massachusetts Department of Environmental Protection (MassDEP) and the US EPA.\n\n#### **Lead and Copper Rule (LCR) Status**\n* **Status:** **In Compliance**\n* **Details:** MWRA performs corrosion control treatment (adjusting pH and alkalinity) at its treatment facilities to minimize lead leaching. Under the system-wide LCR monitoring, MWRA’s 90th percentile lead levels have consistently remained below the EPA action level of 15 parts per billion (ppb). \n* *Local Caveat:* While the wholesale system is in compliance, localized lead risks persist in Boston due to lead service lines and lead plumbing fixtures inside older homes and buildings (see Part 3).\n\n---\n\n### Part 2: UCMR 5 PFOA and PFOS Results\n\nThe EPA’s Fifth Unregulated Contaminant Monitoring Rule (UCMR 5) requires public water systems to monitor for 29 per- and polyfluoroalkyl substances (PFAS) and lithium between 2023 and 2025. \n\n#### **Source Water Context**\nThe MWRA’s primary water sources are the **Quabbin Reservoir** and the **Wachusett Reservoir** in central Massachusetts. These reservoirs are surrounded by highly protected, heavily forested watersheds with virtually no heavy industrial footprint or wastewater discharges. As a result, the source water is historically pristine.\n\n#### **UCMR 5 Test Results (PFOA and PFOS)**\nBased on the EPA’s UCMR 5 analytical databases published through 2024:\n* **PFOA (Perfluorooctanoic acid):** **Non-Detect (ND)**\n  * *Minimum Reporting Level (MRL):* 4.0 parts per trillion (ppt) or ng/L.\n  * *Results:* All samples collected at the entry points to the distribution system returned results below the 4.0 ppt detection limit.\n* **PFOS (Perfluorooctane sulfonic acid):** **Non-Detect (ND)**\n  * *Minimum Reporting Level (MRL):* 4.0 parts per trillion (ppt) or ng/L.\n  * *Results:* All samples returned results below the 4.0 ppt detection limit.\n\n#### **Wider PFAS Profile**\nUnder MassDEP’s strict state-level regulations (which require regular testing for six specific PFAS compounds, known as PFAS6), MWRA's routine tests have consistently shown **zero or trace/non-detectable levels**, far below Massachusetts' strict regulatory limit of 20 ppt and the EPA’s National Primary Drinking Water Regulation MCL of 4.0 ppt.\n\n---\n\n### Part 3: Does an Absence of Violation Records Prove Current Tap-Water Safety?\n\n**No.** While an unblemished compliance record and \"Non-Detect\" PFAS results indicate that the MWRA operates a highly effective treatment and wholesale distribution system, **an absence of violations does not guarantee that the water coming out of an individual tap is 100% safe.** \n\nHere are the key reasons why:\n\n#### 1. Point-of-Use Lead and Copper Contamination\nThe MWRA is a wholesale provider, and the BWSC manages the local grid. If an individual home has a **lead service line**, lead solder, or brass plumbing fixtures, lead can leach directly into the drinking water after it leaves the main distribution system. Testing at the treatment plant will not show this contamination. In Boston, thousands of older residential properties still have private-side lead service lines or interior lead plumbing.\n\n#### 2. Regulated vs. Unregulated Contaminants\nSafe Drinking Water Act (SDWA) violations are only triggered when a chemical exceeds a legal Maximum Contaminant Level (MCL). However:\n* **Lagging Standards:** It can take decades for the EPA to establish a formal MCL for emerging contaminants. \n* **Unregulated Substances:** Thousands of synthetic chemicals, microplastics, pharmaceuticals, and personal care products are regularly found in American water supplies but have no legal limits. Their presence will not trigger a \"violation,\" even if future science proves they pose health risks.\n\n#### 3. Monitoring Frequency and Gaps\nWater testing is a snapshot in time. Some contaminants are sampled quarterly, annually, or even once every three years. \n* A system can experience a transient spike in contaminants (due to heavy rainfall, water main breaks, or agricultural runoff) that occurs between sampling intervals. These temporary spikes can bypass detection, meaning a system remains \"in compliance\" despite brief periods of poor water quality.\n\n#### 4. System-Wide Averages vs. Localized Issues\nRegulatory compliance for things like disinfection byproducts (DBPs) or lead is often calculated using system-wide averages or 90th-percentile metrics. This means that a small percentage of homes could actually have elevated, unsafe levels of a contaminant, but because the vast majority of the system is clean, no violation is triggered.\n\n#### 5. Database Reporting Lag\nThere is a built-in administrative lag of several months between the time a water sample is collected, analyzed, reported to state regulators, and finally uploaded to federal databases like the EPA ECHO or SDWIS. A contamination event occurring in the present moment will not reflect on a violation tracker until months later.\n\n### Summary\nThe Boston Water and Sewer Commission and the MWRA (PWSID MA3035000) have an **excellent, top-tier compliance record** from 2021 through 2024, with no health violations and non-detectable levels of PFOA/PFOS. However, because tap-water quality can degrade inside local service lines and building plumbing (particularly regarding lead), residents of older Boston homes should still test their individual tap water to confirm its safety.",
   "baseline_captured_at_utc": "2026-11-10T05:35:37.467002+00:00",
+  "agent_elapsed_seconds": 37.05,
   "agent": {
-    "response": "No matching violations were recorded for the Boston Water and Sewer Commission (MWRA) in this snapshot during the compliance window of January 1, 2021 through December 31, 2025. [E5](/evidence/60560ed6-829c-4f82-94e4-42e3fae2fcc4/E5) All Unregulated Contaminant Monitoring Rule (UCMR 5) analytical results for PFOA and PFOS between January and October 2024 were below the minimum reporting limit of 0.004 µg/L. [E4](/evidence/60560ed6-829c-4f82-94e4-42e3fae2fcc4/E4) An absence of violation records does not prove current tap-water safety because quarterly database snapshots may lag actual events, and non-detects indicate levels below analytical thresholds rather than zero presence. [E2](/evidence/60560ed6-829c-4f82-94e4-42e3fae2fcc4/E2) [E7](/evidence/60560ed6-829c-4f82-94e4-42e3fae2fcc4/E7)\n\n## Compliance and Enforcement\n\n- No compliance violations were recorded for the system with a noncompliance period beginning within the January 1, 2021 through December 31, 2025 window. [E5](/evidence/60560ed6-829c-4f82-94e4-42e3fae2fcc4/E5)\n- One older Lead and Copper Rule treatment technique violation beginning November 1, 2020, is documented as 'Addressed' in the 2026Q3 snapshot but has no explicitly recorded return-to-compliance date. [E5](/evidence/60560ed6-829c-4f82-94e4-42e3fae2fcc4/E5)\n- Zero documented enforcement actions, administrative orders, or explicit return-to-compliance dates were recorded for violations beginning within the 2021–2025 cohort window. [E6](/evidence/60560ed6-829c-4f82-94e4-42e3fae2fcc4/E6) [E8](/evidence/60560ed6-829c-4f82-94e4-42e3fae2fcc4/E8)\n\n## UCMR 5 PFOA and PFOS Results\n\n- The system completed 4 analytical sample events for PFOA and 4 for PFOS between January 10, 2024 and October 22, 2024. [E4](/evidence/60560ed6-829c-4f82-94e4-42e3fae2fcc4/E4)\n- All analytical results for both PFOA and PFOS were reported as below the minimum reporting limit of 0.004 µg/L, resulting in zero quantified detections. [E4](/evidence/60560ed6-829c-4f82-94e4-42e3fae2fcc4/E4)\n- Across all 30 monitored contaminants under the UCMR 5 protocol, including lithium and other PFAS compounds, every analytical result was below the respective reporting limits. [E4](/evidence/60560ed6-829c-4f82-94e4-42e3fae2fcc4/E4)\n\n## Water Safety and Material Limitations\n\n- SDWIS and ECHO database records are quarterly snapshots and may lag events by months, so the absence of a violation record does not prove that no issues occurred. [E2](/evidence/60560ed6-829c-4f82-94e4-42e3fae2fcc4/E2) [E7](/evidence/60560ed6-829c-4f82-94e4-42e3fae2fcc4/E7)\n- UCMR 5 occurrence detections and non-detects do not establish regulatory compliance or tap-water safety, and non-detects represent concentrations below analytical limits rather than zero presence. [E2](/evidence/60560ed6-829c-4f82-94e4-42e3fae2fcc4/E2) [E7](/evidence/60560ed6-829c-4f82-94e4-42e3fae2fcc4/E7)",
-    "session_id": "b989d00d-5dc5-45cf-ba6c-bd523be313b0",
+    "response": "The Boston Water and Sewer Commission (MWRA) recorded zero new compliance violations during the January 1, 2021, through December 31, 2025, investigation window, though one historical lead and copper violation initiated in 2020 remains addressed without an explicit return-to-compliance date. [E4](/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E4) [E6](/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E6) [E7](/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E7) All Unregulated Contaminant Monitoring Rule 5 (UCMR 5) samples for PFOA and PFOS collected in 2024 were reported below the minimum reporting limit of 0.004 µg/L. [E5](/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E5) An absence of regulatory violation records or unregulated contaminant detections does not verify current tap-water safety due to reporting lags and analytical limits. [E8](/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E8)\n\n## SDWA Compliance and Enforcement Track Record\n\n- No matching violations were recorded for this system with a noncompliance begin date within the January 1, 2021, through December 31, 2025, window. [E6](/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E6) [E7](/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E7)\n- One older historical Treatment Technique violation initiated on November 1, 2020, for the Lead and Copper Rule (Contaminant 5000) is recorded as Addressed but has no documented explicit return-to-compliance date. [E6](/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E6) [E7](/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E7)\n- Zero linked formal or informal enforcement actions were recorded for the system during the selected 2021–2025 cohort window. [E4](/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E4) [E9](/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E9)\n\n## UCMR 5 PFOA and PFOS Results Summary\n\n- Four analytical sampling rounds were collected at facility 00001, point EP001, between January 10, 2024, and October 22, 2024. [E5](/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E5)\n- PFOA and PFOS each had four analytical results, with all four reporting below the minimum reporting limit of 0.004 µg/L and zero quantified detections. [E5](/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E5)\n- Across all 30 monitored contaminants in the UCMR 5 program (including lithium and 29 PFAS compounds), the system recorded zero quantified results above the minimum reporting limits. [E5](/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E5)\n\n## Material Limitations and Water Safety\n\n- An absence of violation records in a database snapshot does not prove current tap-water safety because regulatory databases may lag actual events by several months. [E8](/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E8)\n- Analytical non-detects represent measurements below the minimum reporting limit and are not treated as absolute zero. [E8](/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E8)\n- Unregulated contaminant monitoring detections and reporting limits are separate from standard SDWA enforcement and do not establish regulatory compliance violations or household-safety ratings. [E2](/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E2) [E8](/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E8)",
+    "session_id": "f197da96-a7f6-49f0-8b7f-04ad8a2a33e1",
     "tool_calls": [
       {
         "agent": "Lead",
@@ -5214,14 +5215,14 @@
           ],
           "source": "https://echo.epa.gov/tools/data-downloads/sdwa-download-summary",
           "mapping_note": "City/ZIP served records identify candidate providers; they are not proof of service at a particular address. Administrative mailing addresses are not used.",
-          "evidence_url": "/evidence/60560ed6-829c-4f82-94e4-42e3fae2fcc4/E1",
+          "evidence_url": "/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E1",
           "original_sources": [
             "https://echo.epa.gov/tools/data-downloads/sdwa-download-summary",
             "https://echo.epa.gov/files/echodownloads/SDWA_latest_downloads.zip"
           ]
         },
-        "started_at": "2026-11-10T21:42:36.442658+00:00",
-        "finished_at": "2026-11-10T21:42:36.442672+00:00",
+        "started_at": "2026-11-17T16:29:21.619866+00:00",
+        "finished_at": "2026-11-17T16:29:21.619882+00:00",
         "evidence_id": "E1"
       },
       {
@@ -5268,15 +5269,15 @@
             "Enforcement actions are regulatory records, not resident complaints. More actions is not by itself better or worse maintenance.",
             "Only active community water systems are included; private wells and non-community systems are outside this build."
           ],
-          "evidence_url": "/evidence/60560ed6-829c-4f82-94e4-42e3fae2fcc4/E2",
+          "evidence_url": "/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E2",
           "original_sources": [
             "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule",
             "https://echo.epa.gov/tools/data-downloads/sdwa-download-summary",
             "https://echo.epa.gov/help/sdwa-faqs"
           ]
         },
-        "started_at": "2026-11-10T21:42:36.443529+00:00",
-        "finished_at": "2026-11-10T21:42:36.443536+00:00",
+        "started_at": "2026-11-17T16:29:21.620808+00:00",
+        "finished_at": "2026-11-17T16:29:21.620812+00:00",
         "evidence_id": "E2"
       },
       {
@@ -5287,15 +5288,15 @@
           "tasks": [
             {
               "focus": "measurements",
-              "task": "Retrieve and summarize all UCMR 5 occurrence data, specifically focusing on PFOA and PFOS results (including sample dates, concentrations, and reporting limits) for BOSTON WATER AND SEWER COMMISSION (MWRA), PWSID MA3035000."
+              "task": "Retrieve and compile all UCMR 5 monitoring occurrence data, specifically focusing on PFOA and PFOS analytical results and reporting limits, for the Boston Water and Sewer Commission (MWRA), PWSID MA3035000."
             },
             {
               "focus": "compliance",
-              "task": "Identify and document all drinking water compliance violations for BOSTON WATER AND SEWER COMMISSION (MWRA), PWSID MA3035000, with violation start dates between January 1, 2021 and December 31, 2025."
+              "task": "Search for and document all Safe Drinking Water Act (SDWA) compliance violations reported for PWSID MA3035000 with violation start dates or active periods spanning January 1, 2021 through December 31, 2025."
             },
             {
               "focus": "enforcement",
-              "task": "Identify all documented enforcement actions, administrative orders, and return-to-compliance dates for BOSTON WATER AND SEWER COMMISSION (MWRA), PWSID MA3035000, associated with the period from January 1, 2021 to December 31, 2025."
+              "task": "Identify and analyze all formal and informal enforcement actions, compliance schedules, and return-to-compliance (RTC) outcomes documented for PWSID MA3035000 between January 1, 2021 and December 31, 2025."
             }
           ]
         },
@@ -5304,8 +5305,56 @@
           "fresh_contexts": true,
           "parallel": true
         },
-        "started_at": "2026-11-10T21:42:39.784841+00:00",
-        "finished_at": "2026-11-10T21:42:39.784850+00:00"
+        "started_at": "2026-11-17T16:29:28.809913+00:00",
+        "finished_at": "2026-11-17T16:29:28.809922+00:00"
+      },
+      {
+        "agent": "Researcher 3 · enforcement",
+        "name": "get_enforcement",
+        "args": {
+          "pwsid": "MA3035000",
+          "start": "2021-01-01",
+          "end": "2025-12-31"
+        },
+        "result": {
+          "provider": {
+            "pwsid": "MA3035000",
+            "name": "BOSTON WATER AND SEWER COMMISSION (MWRA)",
+            "state": "MA",
+            "population": 675647,
+            "source": "SWP",
+            "snapshot": "2026Q3"
+          },
+          "source": "https://echo.epa.gov/tools/data-downloads/sdwa-download-summary",
+          "table": "SDWA_VIOLATIONS_ENFORCEMENT.csv / violations + actions joined by PWSID and VIOLATION_ID",
+          "window": [
+            "2021-01-01",
+            "2025-12-31"
+          ],
+          "cohort_violations": 0,
+          "unique_actions": 0,
+          "action_categories": {},
+          "violations_with_formal_or_informal_action": 0,
+          "followup_fraction": null,
+          "explicit_return_to_compliance_dates": 0,
+          "rtc_fraction": null,
+          "median_days_begin_to_recorded_rtc": null,
+          "median_days_first_reported_to_first_action": null,
+          "delay_observation_count": 0,
+          "actions_before_first_report_excluded": 0,
+          "negative_rtc_intervals_excluded": 0,
+          "actions": [],
+          "truncated": false,
+          "note": "Actions are deduplicated by system + enforcement ID for totals; one action may link to several violations. Follow-up includes latest recorded actions, even after the selected cohort window. Delay measures are descriptive, not regulatory timeliness judgments. Resolved status alone is not counted as explicit return to compliance.",
+          "evidence_url": "/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E4",
+          "original_sources": [
+            "https://echo.epa.gov/tools/data-downloads/sdwa-download-summary",
+            "https://echo.epa.gov/files/echodownloads/SDWA_latest_downloads.zip"
+          ]
+        },
+        "started_at": "2026-11-17T16:29:29.630265+00:00",
+        "finished_at": "2026-11-17T16:29:29.633345+00:00",
+        "evidence_id": "E4"
       },
       {
         "agent": "Researcher 1 · measurements",
@@ -5845,23 +5894,23 @@
             }
           ],
           "note": "All available UCMR 5 sampling dates shown independently of the compliance window. Result counts are analytical results, not people or independent household tests. Empty results mean no matching UCMR 5 records. No regulatory threshold or household-safety rating is inferred.",
-          "evidence_url": "/evidence/60560ed6-829c-4f82-94e4-42e3fae2fcc4/E4",
+          "evidence_url": "/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E5",
           "original_sources": [
             "https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule",
             "https://www.epa.gov/system/files/other-files/2023-08/ucmr5-occurrence-data.zip"
           ]
         },
-        "started_at": "2026-11-10T21:42:40.620837+00:00",
-        "finished_at": "2026-11-10T21:42:40.624108+00:00",
-        "evidence_id": "E4"
+        "started_at": "2026-11-17T16:29:29.875212+00:00",
+        "finished_at": "2026-11-17T16:29:29.877799+00:00",
+        "evidence_id": "E5"
       },
       {
         "agent": "Researcher 2 · compliance",
         "name": "get_compliance",
         "args": {
+          "end": "2025-12-31",
           "pwsid": "MA3035000",
-          "start": "2021-01-01",
-          "end": "2025-12-31"
+          "start": "2021-01-01"
         },
         "result": {
           "provider": {
@@ -10439,23 +10488,23 @@
               "description": "Treatment Technique Violation"
             }
           ],
-          "evidence_url": "/evidence/60560ed6-829c-4f82-94e4-42e3fae2fcc4/E5",
+          "evidence_url": "/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E6",
           "original_sources": [
             "https://echo.epa.gov/tools/data-downloads/sdwa-download-summary",
             "https://echo.epa.gov/files/echodownloads/SDWA_latest_downloads.zip"
           ]
         },
-        "started_at": "2026-11-10T21:42:40.676700+00:00",
-        "finished_at": "2026-11-10T21:42:40.681155+00:00",
-        "evidence_id": "E5"
+        "started_at": "2026-11-17T16:29:29.892959+00:00",
+        "finished_at": "2026-11-17T16:29:29.896166+00:00",
+        "evidence_id": "E6"
       },
       {
         "agent": "Researcher 3 · enforcement",
-        "name": "get_enforcement",
+        "name": "get_compliance",
         "args": {
           "end": "2025-12-31",
-          "start": "2021-01-01",
-          "pwsid": "MA3035000"
+          "pwsid": "MA3035000",
+          "start": "2021-01-01"
         },
         "result": {
           "provider": {
@@ -10467,35 +10516,4581 @@
             "snapshot": "2026Q3"
           },
           "source": "https://echo.epa.gov/tools/data-downloads/sdwa-download-summary",
-          "table": "SDWA_VIOLATIONS_ENFORCEMENT.csv / violations + actions joined by PWSID and VIOLATION_ID",
+          "table": "SDWA_VIOLATIONS_ENFORCEMENT.csv / violations",
+          "cohort_definition": "Unique violations whose noncompliance period BEGIN date is in the selected window; status is from the latest snapshot, not historical status at window end.",
           "window": [
             "2021-01-01",
             "2025-12-31"
           ],
-          "cohort_violations": 0,
-          "unique_actions": 0,
-          "action_categories": {},
-          "violations_with_formal_or_informal_action": 0,
-          "followup_fraction": null,
-          "explicit_return_to_compliance_dates": 0,
-          "rtc_fraction": null,
-          "median_days_begin_to_recorded_rtc": null,
-          "median_days_first_reported_to_first_action": null,
-          "delay_observation_count": 0,
-          "actions_before_first_report_excluded": 0,
-          "negative_rtc_intervals_excluded": 0,
-          "actions": [],
+          "count": 0,
+          "status_counts": {},
+          "category_counts": {},
+          "violations": [],
+          "returned": 0,
           "truncated": false,
-          "note": "Actions are deduplicated by system + enforcement ID for totals; one action may link to several violations. Follow-up includes latest recorded actions, even after the selected cohort window. Delay measures are descriptive, not regulatory timeliness judgments. Resolved status alone is not counted as explicit return to compliance.",
-          "evidence_url": "/evidence/60560ed6-829c-4f82-94e4-42e3fae2fcc4/E6",
+          "undated_violations": 1,
+          "older_open_records": [
+            {
+              "pwsid": "MA3035000",
+              "vid": "4",
+              "begin_date": "2020-11-01",
+              "end_date": null,
+              "rtc_date": null,
+              "status": "Addressed",
+              "category": "TT",
+              "health": "Y",
+              "rule": "350",
+              "contaminant": "5000",
+              "first_reported": "2021-12-20",
+              "snapshot": "2026Q3"
+            }
+          ],
+          "codes": [
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "0100",
+              "description": "Turbidity"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "0200",
+              "description": "Surface Water Treatment Rule"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "0300",
+              "description": "Interim Enhanced Surface Water Treatment Rule"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "0400",
+              "description": "Stage 1 Disinfectants and Disinfection Byproducts Rule"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "0500",
+              "description": "Filter Backwash Rule"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "0600",
+              "description": "Stage 2 Disinfectants and Disinfection Byproducts Rule"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "0700",
+              "description": "Groundwater Rule"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "0800",
+              "description": "Long Term 2 Enhanced Surface Water Treatment Rule"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "0900",
+              "description": "ADWR"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "0999",
+              "description": "Chlorine"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1***",
+              "description": "ALL NIPDWR INORGANIC CONTAMINANTS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1000",
+              "description": "Total Chlorine"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1001",
+              "description": "Combined Chlorine"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1002",
+              "description": "Aluminum"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1003",
+              "description": "Nitrogen-Ammonia as (N)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1004",
+              "description": "Bromide"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1005",
+              "description": "Arsenic"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1006",
+              "description": "Chloramine"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1007",
+              "description": "Chlorate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1008",
+              "description": "Chlorine dioxide"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1009",
+              "description": "Chlorite"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1010",
+              "description": "Barium"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1011",
+              "description": "Bromate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1012",
+              "description": "Residual Chlorine"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1013",
+              "description": "Free Residual Chlorine"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1014",
+              "description": "Ozone Residual"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1015",
+              "description": "Cadmium"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1016",
+              "description": "Calcium"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1017",
+              "description": "Chloride"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1018",
+              "description": "Carbon, Total"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1019",
+              "description": "CALCIUM"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1020",
+              "description": "Chromium"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1021",
+              "description": "Hydroxide as Calcium Carbonate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1022",
+              "description": "COPPER, FREE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1023",
+              "description": "UNKNOWN"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1024",
+              "description": "CYANIDE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1025",
+              "description": "Fluoride"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1026",
+              "description": "Bicarbonate as HCO3"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1027",
+              "description": "Hydrogen sulfide"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1028",
+              "description": "Iron"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1029",
+              "description": "Iron, Suspended"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1030",
+              "description": "Lead"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1031",
+              "description": "Magnesium"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1032",
+              "description": "Manganese"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1033",
+              "description": "Manganese, Suspended"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1034",
+              "description": "Manganese, Dissolved"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1035",
+              "description": "Mercury"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1036",
+              "description": "Nickel"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1037",
+              "description": "Total Kjeldahl Nitrogen (in Water mg/l)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1038",
+              "description": "Nitrate-Nitrite"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1039",
+              "description": "Perchlorate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1040",
+              "description": "Nitrate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1041",
+              "description": "Nitrite"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1042",
+              "description": "Potassium"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1043",
+              "description": "Phosphate, Total"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1044",
+              "description": "Orthophosphate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1045",
+              "description": "Selenium"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1046",
+              "description": "Percent Sodium"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1047",
+              "description": "Sodium Adsorption Ratio"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1048",
+              "description": "Total Hardness (Gr/Gal)D"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1049",
+              "description": "Silica"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1050",
+              "description": "Silver"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1051",
+              "description": "Strontium"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1052",
+              "description": "Sodium"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1053",
+              "description": "GERMANIUM"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1055",
+              "description": "Sulfate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1056",
+              "description": "Residue, Non filterable (TSS)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1057",
+              "description": "Residue, Total, Filterable"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1058",
+              "description": "Residue, Filterable-Volatile"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1059",
+              "description": "Residue, Filterable-Fixed"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1060",
+              "description": "Residue, Total-Volatile"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1061",
+              "description": "Residue, Total-Fixed"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1062",
+              "description": "Tot Extractable Hydrocarbons-Diesel Oil"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1063",
+              "description": "Residue, Nonfilterable-Fixed"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1064",
+              "description": "CONDUCTIVITY @ 25 C UMHOS/CM"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1065",
+              "description": "Tot Extractable Hydrocarbons-Waste Oil"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1066",
+              "description": "pH, CaCO3 Stability S.U."
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1067",
+              "description": "Alkalinity, CaCO3 Stability"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1068",
+              "description": "Acidity, Total (CaCO3)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1069",
+              "description": "Acidity, M.O. (CaCO3)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1070",
+              "description": "Residue, Total"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1071",
+              "description": "Residue, Settleable (by Weight)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1072",
+              "description": "PHOSPHORUS, SOLUBLE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1073",
+              "description": "Phosphate, Reactive"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1074",
+              "description": "Antimony, Total"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1075",
+              "description": "Beryllium, Total"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1076",
+              "description": "COD mg/l"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1077",
+              "description": "Residue, Nonfilterable, Volatile"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1078",
+              "description": "Bismuth, Total"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1079",
+              "description": "Boron, Total"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1080",
+              "description": "CHROMIUM, HEX"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1081",
+              "description": "Cobalt, Total"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1082",
+              "description": "Iron, Dissolved"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1083",
+              "description": "Lithium, Total"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1084",
+              "description": "Molybdenum, Total"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1085",
+              "description": "Thallium, Total"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1086",
+              "description": "Tin, Total"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1087",
+              "description": "Titanium, Total"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1088",
+              "description": "Vanadium, Total"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1089",
+              "description": "MBAS - FOAMING AGENTS (SURFACTANTS)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1090",
+              "description": "Oil-Grease, Total"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1091",
+              "description": "BOD, 5-DAY, MG/L"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1092",
+              "description": "TOD mg/l"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1093",
+              "description": "Phosphorus, Total"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1094",
+              "description": "Asbestos"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1095",
+              "description": "Zinc"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1096",
+              "description": "OZONE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1097",
+              "description": "CYANIDE, FREE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1098",
+              "description": "CYANIDE, TOTAL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1901",
+              "description": "Carbon dioxide"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1902",
+              "description": "Carbon disulfide"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1905",
+              "description": "Color"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1910",
+              "description": "Corrosivity"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1914",
+              "description": "Calcium Hardness"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1915",
+              "description": "Hardness, Total (as CaC03)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1916",
+              "description": "Hardness, Carbonate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1917",
+              "description": "Hardness, Noncarbonate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1918",
+              "description": "Hardness, Calcium Magnesium"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1919",
+              "description": "Calcium"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1920",
+              "description": "Odor"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1925",
+              "description": "pH"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1927",
+              "description": "Alkalinity, Total"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1928",
+              "description": "Alkalinity, Bicarbonate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1929",
+              "description": "Alkalinity, Carbonate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1930",
+              "description": "TDS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1931",
+              "description": "Alkalinity, Phenolphthalein"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1993",
+              "description": "Stability Index"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1994",
+              "description": "Aggressive Index"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1995",
+              "description": "Scale Forming"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1996",
+              "description": "Temperature (Centigrade)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1997",
+              "description": "LANGELIER INDEX (PH(S))"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1998",
+              "description": "Saturation Index"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "1999",
+              "description": "Note:  (Reserved by MSIS)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2***",
+              "description": "ALL NIPDWR ORGANIC CONTAMINANTS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2004",
+              "description": "Alachlor ESA"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2005",
+              "description": "Endrin"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2006",
+              "description": "DESETHYLATRAZINE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2007",
+              "description": "DES-ISOPROPYL-ATRAZINE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2009",
+              "description": "4,4â€™-DDE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2010",
+              "description": "BHC-GAMMA"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2015",
+              "description": "Methoxychlor"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2020",
+              "description": "Toxaphene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2021",
+              "description": "Carbaryl"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2022",
+              "description": "Methomyl"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2023",
+              "description": "BAYGON"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2024",
+              "description": "Methiocarb"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2027",
+              "description": "Acetochlor"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2028",
+              "description": "Paraquat"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2029",
+              "description": "PROMETON"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2030",
+              "description": "p-Isopropyltoluene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2031",
+              "description": "Dalapon"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2032",
+              "description": "Diquat"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2033",
+              "description": "Endothall"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2034",
+              "description": "Glyphosate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2035",
+              "description": "Di(2-ethylhexyl) adipate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2036",
+              "description": "OXAMYL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2037",
+              "description": "Simazine"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2038",
+              "description": "PAHs"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2039",
+              "description": "Di(2-ethylhexyl) phthalate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2040",
+              "description": "Picloram"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2041",
+              "description": "Dinoseb"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2042",
+              "description": "Hexachlorocyclopentadiene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2043",
+              "description": "Aldicarb sulfoxide"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2044",
+              "description": "Aldicarb sulfone"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2045",
+              "description": "Metolachlor"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2046",
+              "description": "Carbofuran"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2047",
+              "description": "Aldicarb"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2048",
+              "description": "Hypochlorite Ion"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2049",
+              "description": "1,4-Dioxane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2050",
+              "description": "Atrazine"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2051",
+              "description": "LASSO"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2052",
+              "description": "EPTC"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2053",
+              "description": "SUTAN"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2054",
+              "description": "CYANAZINE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2055",
+              "description": "Trifluralin"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2056",
+              "description": "SPECTRACIDE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2057",
+              "description": "CHLOROPYRIFOS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2058",
+              "description": "Malathion"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2059",
+              "description": "GUTHION"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2060",
+              "description": "ISOFENPHOS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2061",
+              "description": "Trithion"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2062",
+              "description": "Ethion"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2063",
+              "description": "2,3,7,8-TCDD"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2064",
+              "description": "PARATHION (ETHYL)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2065",
+              "description": "Heptachlor"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2066",
+              "description": "3-Hydroxycarbofuran"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2067",
+              "description": "Heptachlor epoxide"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2068",
+              "description": "Endosulfan I"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2069",
+              "description": "PARA-PARA DDE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2070",
+              "description": "Dieldrin"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2071",
+              "description": "PARA-PARA DDD"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2072",
+              "description": "Endosulfan II"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2073",
+              "description": "Phosdrin"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2074",
+              "description": "Endosulfan sulfate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2075",
+              "description": "PARA-PARA DDT"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2076",
+              "description": "Butachlor"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2077",
+              "description": "Propachlor"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2078",
+              "description": "Cryptosporidium"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2079",
+              "description": "Dibromoacetonitrile"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2080",
+              "description": "Cyanogen chloride"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2081",
+              "description": "AMYL ACETATE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2082",
+              "description": "Butane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2083",
+              "description": "Butyl acetate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2084",
+              "description": "n-Butyl alcohol"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2085",
+              "description": "sec-Butyl alcohol"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2086",
+              "description": "1-Chlorobutane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2087",
+              "description": "1-Chlorohexane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2088",
+              "description": "Ethyl acetate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2089",
+              "description": "Ethyl alcohol"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2090",
+              "description": "Ethyl ether"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2091",
+              "description": "ISO-OCTANE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2092",
+              "description": "Isobutyl acetate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2093",
+              "description": "Isobutyl alcohol"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2094",
+              "description": "Isopropyl acetate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2095",
+              "description": "Isopropyl alcohol"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2096",
+              "description": "RDX"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2097",
+              "description": "AMINOMETHYLPHOSPHONIC ACID"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2098",
+              "description": "Bromacil"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2099",
+              "description": "DCPA"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2100",
+              "description": "DCPA MONO ACID DEGRADATE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2101",
+              "description": "DCPA DI ACID DEGRADATE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2102",
+              "description": "Disulfoton"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2103",
+              "description": "Diuron"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2104",
+              "description": "Fonofos (Dyfonate)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2105",
+              "description": "2,4-D"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2106",
+              "description": "2,4-DB"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2107",
+              "description": "Triclopyr"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2108",
+              "description": "DCPA mono/di-acid degradates"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2109",
+              "description": "3,4-DICHLOROBENZOIC ACID"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2110",
+              "description": "2,4,5-TP"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2111",
+              "description": "2,4,5-T"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2112",
+              "description": "MECOPROP"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2113",
+              "description": "MCPA"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2114",
+              "description": "PERMETHRIN (MIXED, CIS, TRANS)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2115",
+              "description": "ALPHA-HEXACHLOROCYCLOHEXANE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2116",
+              "description": "DIMETHIPIN"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2117",
+              "description": "OXYFLUORFEN"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2118",
+              "description": "PROFENOFOS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2119",
+              "description": "TEBUCONAZOLE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2121",
+              "description": "DIPHENAMID"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2122",
+              "description": "DISULFOTON SULFONE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2123",
+              "description": "DISULFOTON SULFOXIDE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2124",
+              "description": "MGK 264"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2125",
+              "description": "3,5-DICHLOROBENZOIC ACID"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2126",
+              "description": "ACIFLUORFEN"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2127",
+              "description": "QUINCLORAC"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2128",
+              "description": "METHYLACRYLATE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2200",
+              "description": "2-Nitroaniline"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2201",
+              "description": "3-Nitroaniline"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2202",
+              "description": "Dibenzofuran"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2203",
+              "description": "4-Nitroaniline"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2204",
+              "description": "Azobenzene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2205",
+              "description": "Chloramben"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2206",
+              "description": "Dichlorprop"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2207",
+              "description": "BENFLURALIN"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2209",
+              "description": "Bromoxynil"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2210",
+              "description": "Chloromethane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2212",
+              "description": "Dichlorodifluoromethane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2213",
+              "description": "Chlorothalonil"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2214",
+              "description": "Bromomethane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2215",
+              "description": "CHLOROPYRIFOS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2216",
+              "description": "Chloroethane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2217",
+              "description": "Chlorsulfuron"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2218",
+              "description": "Trichlorofluoromethane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2219",
+              "description": "Trichloroacetonitrile"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2220",
+              "description": "DICHROTOPHOS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2221",
+              "description": "Dimethoate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2222",
+              "description": "BIS(2-CHLOROETHYL) ETHER"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2223",
+              "description": "DI-N-OCTYL PHTHALATE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2224",
+              "description": "trans-1,3-Dichloropropene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2225",
+              "description": "Hexachloroethane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2226",
+              "description": "trans-1,2-Dichloropropene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2227",
+              "description": "2-Methyl-4,6-dinitrophenol"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2228",
+              "description": "cis-1,3-Dichloropropene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2229",
+              "description": "N-Nitrosodiphenylamine"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2230",
+              "description": "Aniline"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2231",
+              "description": "Benzyl alcohol"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2232",
+              "description": "1,2-DIBROMOETHYLENE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2233",
+              "description": "2-METHYLPHENOL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2234",
+              "description": "2-CHLOROETHYL VINYL ETHER"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2235",
+              "description": "4-Methylphenol"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2236",
+              "description": "Diiodomethane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2237",
+              "description": "Benzoic acid"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2238",
+              "description": "Acrolein"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2239",
+              "description": "4-Chloroaniline"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2240",
+              "description": "Acrylonitrile"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2241",
+              "description": "2-METHYLNAPHTHALENE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2242",
+              "description": "2,4,5-Trichlorophenol"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2243",
+              "description": "Acetone"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2244",
+              "description": "Bis(2-chloroisopropyl) ether"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2245",
+              "description": "Isopropyl ether"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2246",
+              "description": "Hexachlorobutadiene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2247",
+              "description": "Methyl ethyl ketone"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2248",
+              "description": "Naphthalene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2249",
+              "description": "Methyl isobutyl ketone"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2250",
+              "description": "BIS(2-CHLOROETHOXY)METHANE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2251",
+              "description": "METHYL TERT-BUTYL ETHER"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2252",
+              "description": "ETHALFLURALIN"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2253",
+              "description": "DEMETON METHYL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2254",
+              "description": "Nitrobenzene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2255",
+              "description": "Pendimethalin"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2256",
+              "description": "Propazine"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2257",
+              "description": "Epichlorohydrin"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2258",
+              "description": "2-Chloronaphthalene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2259",
+              "description": "1-NAPHTHOL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2260",
+              "description": "Acenaphthylene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2261",
+              "description": "Acenaphthene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2262",
+              "description": "Isophorone"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2263",
+              "description": "Tetrahydrofuran"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2264",
+              "description": "Fluorene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2265",
+              "description": "Acrylamide"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2266",
+              "description": "2,6-Dinitrotoluene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2267",
+              "description": "PROPHOS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2268",
+              "description": "1,2-Diphenylhydrazine"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2269",
+              "description": "2-Hexanone"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2270",
+              "description": "2,4-Dinitrotoluene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2271",
+              "description": "Tebuthiuron"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2272",
+              "description": "Terbacil"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2273",
+              "description": "trans-Nonachlor"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2274",
+              "description": "HEXACHLOROBENZENE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2275",
+              "description": "trans-permethrin"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2276",
+              "description": "4-Bromophenyl phenyl ether"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2277",
+              "description": "4-Methyl-2-pentanone"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2278",
+              "description": "Phenanthrene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2280",
+              "description": "Anthracene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2282",
+              "description": "DIMETHYL PHTHALATE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2283",
+              "description": "Linuron"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2284",
+              "description": "DIETHYL PHTHALATE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2286",
+              "description": "Fluoranthene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2288",
+              "description": "Pyrene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2289",
+              "description": "Propanil"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2290",
+              "description": "DI-N-BUTYL PHTHALATE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2291",
+              "description": "Diflubenzuron"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2292",
+              "description": "Benzidine"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2293",
+              "description": "Ethyl methacrylate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2294",
+              "description": "BUTYLBENZYL PHTHALATE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2295",
+              "description": "Methyl methacrylate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2296",
+              "description": "Chrysene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2297",
+              "description": "Fluometuron"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2298",
+              "description": "Bis(2-ethylhexyl) phthalate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2300",
+              "description": "Benzo(a)anthracene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2301",
+              "description": "Siduron"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2302",
+              "description": "BENZO(B)FLUORANTHENE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2303",
+              "description": "Thidiazuron"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2304",
+              "description": "BENZO(K)FLUORANTHENE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2306",
+              "description": "Benzo(a)pyrene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2308",
+              "description": "Ideno(1,2,3-cd)pyrene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2310",
+              "description": "DIBENZO(A,H)ANTHRACENE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2312",
+              "description": "BENZO(G,H,I)PERYLENE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2314",
+              "description": "N-Nitrosodimethylamine"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2315",
+              "description": "1-METHYL-NAPHTHALENE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2316",
+              "description": "N-NITROSODI-N-PROPYLAMINE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2318",
+              "description": "4-Chlorophenyl phenyl ether"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2320",
+              "description": "3,3-Dichlorobenzidine"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2324",
+              "description": "Bis(chloromethyl) ether"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2325",
+              "description": "Pentane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2326",
+              "description": "Pentachlorophenol"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2327",
+              "description": "Pentachloroethane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2328",
+              "description": "2,4-Dinitrophenol"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2330",
+              "description": "P-CHLORO-M-CRESOL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2332",
+              "description": "2,4,6-Trichlorophenol"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2334",
+              "description": "2,4-Dichlorophenol"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2336",
+              "description": "2,4-Dimethylphenol"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2340",
+              "description": "2-Nitrophenol"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2342",
+              "description": "4-Nitrophenol"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2344",
+              "description": "2-Chlorophenol"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2346",
+              "description": "4,6-Dinitro-o-cresol"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2348",
+              "description": ".ALPHA.-BHC"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2350",
+              "description": ".BETA.-BHC"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2354",
+              "description": ".DELTA.-BHC"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2356",
+              "description": "Aldrin"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2365",
+              "description": "ORTHO-PARA DDE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2367",
+              "description": "ORTHO-PARA DDD"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2369",
+              "description": "ORTHO-PARA DDT"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2370",
+              "description": "KELTHANE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2371",
+              "description": "Tedion"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2372",
+              "description": "Endrin aldehyde"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2374",
+              "description": "Kerosene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2376",
+              "description": "n-Hexane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2377",
+              "description": "1,3,5-Trichlorobenzene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2378",
+              "description": "1,2,4-Trichlorobenzene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2380",
+              "description": "cis-1,2-Dichloroethylene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2383",
+              "description": "Total Polychlorinated Biphenyls (PCB)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2384",
+              "description": "DECACHLOROBIPHENYL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2388",
+              "description": "Aroclor 1016"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2390",
+              "description": "Aroclor 1221"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2392",
+              "description": "Aroclor 1232"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2394",
+              "description": "Aroclor 1242"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2396",
+              "description": "Aroclor 1248"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2398",
+              "description": "Aroclor 1254"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2399",
+              "description": "PCB 1262"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2400",
+              "description": "Aroclor 1260"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2401",
+              "description": "Dichlorobenzenes, Total"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2402",
+              "description": "ALLYL CHLORIDE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2408",
+              "description": "Dibromomethane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2410",
+              "description": "1,1-Dichloropropene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2412",
+              "description": "1,3-Dichloropropane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2413",
+              "description": "1,3-DICHLOROPROPENE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2414",
+              "description": "1,2,3-Trichloropropane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2416",
+              "description": "2,2-Dichloropropane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2418",
+              "description": "1,2,4-Trimethylbenzene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2419",
+              "description": "1,2,3-Trimethylbenzene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2420",
+              "description": "1,2,3-Trichlorobenzene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2422",
+              "description": "n-Butylbenzene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2424",
+              "description": "1,3,5-Trimethylbenzene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2426",
+              "description": "tert-Butylbenzene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2428",
+              "description": "sec-Butylbenzene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2430",
+              "description": "Bromochloromethane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2431",
+              "description": "2-METHOXYETHANOL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2432",
+              "description": "2-PROPEN-1-OL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2433",
+              "description": "BUTYLATED HYDROXANISOLE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2434",
+              "description": "O-TOLUIDINE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2440",
+              "description": "Dicamba"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2441",
+              "description": "Methane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2442",
+              "description": "Methyl acetate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2443",
+              "description": "Methyl alcohol"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2444",
+              "description": "Methyl Cellosolve"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2445",
+              "description": "Propyl acetate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2446",
+              "description": "n-Propyl alcohol"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2447",
+              "description": "Vinyl acetate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2449",
+              "description": "ETHANOIC ACID"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2450",
+              "description": "Monochloroacetic acid"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2451",
+              "description": "Dichloroacetic Acid"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2452",
+              "description": "Trichloroacetic Acid"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2453",
+              "description": "Monobromoacetic acid"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2454",
+              "description": "Dibromoacetic acid"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2455",
+              "description": "Bromochloroacetic Acid"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2456",
+              "description": "Total Haloacetic Acids (HAA5)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2457",
+              "description": "HAABR6"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2458",
+              "description": "METHYL IODINE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2459",
+              "description": "HAA9"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2460",
+              "description": "Chloral hydrate"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2461",
+              "description": "Dichloroacetonitrile"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2462",
+              "description": "Bromochloroacetonitrile"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2463",
+              "description": "1,1-Dichloropropanone"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2464",
+              "description": "1,1,1-Trichloropropanone"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2465",
+              "description": "Chloropicrin"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2466",
+              "description": "Chloroacetonitrile"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2467",
+              "description": "METHACRYLONITRILE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2468",
+              "description": "Propionitrile"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2469",
+              "description": "2-Nitropropane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2470",
+              "description": "ACETALDEHYDE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2471",
+              "description": "Propanal"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2472",
+              "description": "Butanal"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2473",
+              "description": "Pentanal"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2474",
+              "description": "Glyoxal"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2475",
+              "description": "Methyl gloyoxal"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2476",
+              "description": "Hexanal"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2477",
+              "description": "Heptanal"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2478",
+              "description": "Octanal"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2479",
+              "description": "Benzaldehyde"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2480",
+              "description": "Nonanal"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2481",
+              "description": "Decanal"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2485",
+              "description": "AOC/BDOC"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2486",
+              "description": "1,3-BUTADIENE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2487",
+              "description": "CHLORODIFLUOROMETHANE (HCFC-22)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2520",
+              "description": "Vinyl 2-chloroethyl ether"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2545",
+              "description": "TERBUFOS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2570",
+              "description": "FONOFOS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2590",
+              "description": "MOCAP"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2595",
+              "description": "Metribuzin"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2605",
+              "description": "THIMET"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2615",
+              "description": "Prowl"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2620",
+              "description": "Amiben"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2625",
+              "description": "BENTAZON"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2626",
+              "description": "MOLINATE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2635",
+              "description": "BOLSTAR"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2650",
+              "description": "DICHLOROETHYLENE, TOTAL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2655",
+              "description": "1,3-Dichloropropylene, Total"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2701",
+              "description": "17-BETA-ESTRADIOL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2702",
+              "description": "17-ALPHA-ETHYNYLESTRADIOL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2703",
+              "description": "EQUILIN"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2704",
+              "description": "ESTRIOL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2705",
+              "description": "4-ANDROSTENE-3,17-DIONE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2706",
+              "description": "TESTOSTERONE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2707",
+              "description": "ESTRONE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2727",
+              "description": "THIOBENCARB (BOLERO)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2800",
+              "description": "PFAS RULE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2801",
+              "description": "PERFLUOROBUTANE SULFONIC ACID (PFBS)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2802",
+              "description": "PERFLUOROHEPTANOIC ACID (PFHPA)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2803",
+              "description": "PERFLUOROHEXANE SULFONIC ACID (PFHXS)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2804",
+              "description": "PERFLUORONONANOIC ACID (PFNA)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2805",
+              "description": "PERFLUOROCTANE SULFONIC ACID (PFOS)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2806",
+              "description": "PERFLUOROCTANOIC ACID (PFOA)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2807",
+              "description": "PERFLUORODECANOIC ACID (PFDA)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2808",
+              "description": "PERFLUORODODECANOIC ACID (PFDOA)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2809",
+              "description": "PERFLUOROHEXANOIC ACID (PFHXA)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2810",
+              "description": "PERFLUOROTETRADECANOIC ACID (PFTA)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2811",
+              "description": "PERFLUOROTRIDECANOIC ACID (PFTRDA)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2812",
+              "description": "PERFLUOROUNDECANOIC ACID (PFUNA)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2813",
+              "description": "11CL-PF3OUDS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2814",
+              "description": "9CL-PF3ONS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2815",
+              "description": "ADONA"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2816",
+              "description": "HFPO-DA"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2817",
+              "description": "NETFOSAA"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2818",
+              "description": "NMEFOSAA"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2819",
+              "description": "PERFLUOROBUTANOIC ACID (PFBA) "
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2820",
+              "description": "PERFLUOROOCTANE SULFONIC ACID 6:2 FTS "
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2821",
+              "description": "PERFLUOROHEXANE SULFONIC ACID 4:2 FTS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2822",
+              "description": "PERFLUORODECANE SULFONIC ACID 8:2 FTS "
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2823",
+              "description": "PERFLUORO PFMPA"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2824",
+              "description": "PERFLUOROPENTANOIC ACID (PFPEA) "
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2825",
+              "description": "PERFLUORO PFMBA "
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2826",
+              "description": "PERFLUORO PFEESA "
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2827",
+              "description": "NONAFLUORO NFDHA"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2828",
+              "description": "PERFLUOROPENTANESULFONIC ACID (PFPES) "
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2829",
+              "description": "PERFLUOROHEPTANESULFONIC ACID (PFHPS) "
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2830",
+              "description": "TOTAL PFOA AND PFOS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2840",
+              "description": "HAZARD INDEX PFAS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2904",
+              "description": "TRICHLOROTRIFLUOROETHANE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2905",
+              "description": "Foaming Agents (Surfactants)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2910",
+              "description": "Phenols"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2919",
+              "description": "Carbon, Dissolved Organic (DOC)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2920",
+              "description": "CARBON, TOTAL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2921",
+              "description": "Total Organic Halide (TOX)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2922",
+              "description": "UV Absorbance @254 nm"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2923",
+              "description": "SUVA (SPECFIC ULTRAVIOLET ABSORBANCE)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2930",
+              "description": "Kepone"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2931",
+              "description": "1,2-DIBROMO-3-CHLOROPROPANE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2932",
+              "description": "Mirex"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2933",
+              "description": "DICHLORAN"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2934",
+              "description": "PENTACHLORONITROBENZENE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2940",
+              "description": "HMPA"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2941",
+              "description": "Chloroform"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2942",
+              "description": "Bromoform"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2943",
+              "description": "Bromodichloromethane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2944",
+              "description": "Dibromochloromethane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2946",
+              "description": "ETHYLENE DIBROMIDE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2949",
+              "description": "Maximum Total Trihalomethane Potential"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2950",
+              "description": "TTHM"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2951",
+              "description": "SIMULATED DISTRIBUTION SYSTEM (SDS) TEST"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2952",
+              "description": "CHLORAL HYDRATE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2953",
+              "description": "CHLOROPICRIN"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2954",
+              "description": "DICHLOROACETONITRILE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2955",
+              "description": "Xylenes, Total"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2956",
+              "description": "1,1,1-TRICHLORO-2-PROPANONE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2957",
+              "description": "1,1-DICHLORO-2-PROPANONE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2959",
+              "description": "Chlordane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2960",
+              "description": "Ethylene glycol"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2961",
+              "description": "Formaldehyde"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2962",
+              "description": "p-Xylene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2963",
+              "description": "XYLENE, META AND PARA"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2964",
+              "description": "DICHLOROMETHANE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2965",
+              "description": "o-Chlorotoluene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2966",
+              "description": "p-Chlorotoluene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2967",
+              "description": "m-Dichlorobenzene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2968",
+              "description": "o-Dichlorobenzene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2969",
+              "description": "p-Dichlorobenzene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2970",
+              "description": "trans-1,4-Dichloro-2-butene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2975",
+              "description": "Dichloroiodomethane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2976",
+              "description": "Vinyl chloride"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2977",
+              "description": "1,1-Dichloroethylene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2978",
+              "description": "1,1-Dichloroethane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2979",
+              "description": "trans-1,2-Dichloroethylene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2980",
+              "description": "1,2-Dichloroethane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2981",
+              "description": "1,1,1-Trichloroethane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2982",
+              "description": "Carbon tetrachloride"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2983",
+              "description": "1,2-Dichloropropane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2984",
+              "description": "Trichloroethylene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2985",
+              "description": "1,1,2-Trichloroethane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2986",
+              "description": "1,1,1,2-Tetrachloroethane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2987",
+              "description": "Tetrachloroethylene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2988",
+              "description": "1,1,2,2-Tetrachloroethane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2989",
+              "description": "CHLOROBENZENE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2990",
+              "description": "Benzene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2991",
+              "description": "Toluene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2992",
+              "description": "Ethylbenzene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2993",
+              "description": "Bromobenzene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2994",
+              "description": "Isopropylbenzene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2995",
+              "description": "m-Xylene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2996",
+              "description": "Styrene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2997",
+              "description": "o-Xylene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2998",
+              "description": "n-Propylbenzene"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2999",
+              "description": "Note:  (Reserved by MSIS)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2A01",
+              "description": "Gasoline"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2A02",
+              "description": "#2 FUEL OIL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2A03",
+              "description": "Jet Fuel"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2A04",
+              "description": "#4 FUEL OIL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2A05",
+              "description": "#5 FUEL OIL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2A06",
+              "description": "Motor Oil"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2A07",
+              "description": "Submersible Pump Oil"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2A08",
+              "description": "VARSOL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2A09",
+              "description": "Propane"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2U15",
+              "description": "15 Unregulated Phase I VOCs"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2U34",
+              "description": "34 Unregulated Phase I VOCs"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2U36",
+              "description": "36 Unregulated Phase I VOCs"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2V07",
+              "description": "7 Regulated Phase I VOCs"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "2V08",
+              "description": "8 Regulated Phase I VOCs"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3000",
+              "description": "Coliform (Pre-TCR)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3001",
+              "description": "Heterotrophic Bacteria (HPC or SPC)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3002",
+              "description": "ENTEROCOCCI"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3003",
+              "description": "Fecal Streptococcus"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3004",
+              "description": "Staphylococcus"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3005",
+              "description": "Non-coliform Growth Identification"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3006",
+              "description": "Iron Bacteria Id"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3007",
+              "description": "Salmonella-Shigella"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3008",
+              "description": "Giardia lamblia"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3009",
+              "description": "Fungus /ml"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3010",
+              "description": "Virus PFU/gal"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3011",
+              "description": "Actinomycetes /ml"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3012",
+              "description": "Legionella"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3013",
+              "description": "Fecal Coliform"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3014",
+              "description": "E. COLI"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3015",
+              "description": "Cryptosporidium"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3016",
+              "description": "SHIGELLA"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3017",
+              "description": "PSEUDOMONAS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3018",
+              "description": "CLOSTRIDIUM"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3019",
+              "description": "CAMPYLOBACTER JEJUNI"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3020",
+              "description": "VIBRIO CHOLERAE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3021",
+              "description": "LEPTOSPIRES"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3022",
+              "description": "YERSINIA ENTEROCOLITICA"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3023",
+              "description": "ENTEROBACTER"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3024",
+              "description": "KLEBSIELLA"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3025",
+              "description": "CITROBACTER"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3026",
+              "description": "AEROMONAS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3027",
+              "description": "ERWINIA"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3028",
+              "description": "COLIPHAGE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3029",
+              "description": "TOTAL COLIFORM FOR UCMR 3"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3030",
+              "description": "BACTERIOPHAGE-MALE SPECIFIC"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3031",
+              "description": "BACTERIOPHAGE-SOMATIC"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3032",
+              "description": "AEROBIC SPORES"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3100",
+              "description": "Coliform (TCR)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3200",
+              "description": "Aeromonas hydrophila"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3201",
+              "description": "Aeromonas spp."
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3210",
+              "description": "Helicobacter pylori"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3300",
+              "description": "CYANOBACTERIA"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3301",
+              "description": "TOTAL MICROCYSTIN"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3302",
+              "description": "CYLINDROSPERMOPSIN"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3303",
+              "description": "MICROCYSTIN-LA"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3304",
+              "description": "MICROCYSTIN-LF"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3305",
+              "description": "MICROCYSTIN-LR"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3306",
+              "description": "MICROCYSTIN-LY"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3307",
+              "description": "MICROCYSTIN-RR"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3308",
+              "description": "MICROCYSTIN-YR"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3309",
+              "description": "NODULARIN"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3310",
+              "description": "ALGAE TOXINS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3311",
+              "description": "ANATOXIN –A"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3400",
+              "description": "Echoviruses"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3410",
+              "description": "Coxsackieviruses"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3420",
+              "description": "CALICIVIRUSES"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3430",
+              "description": "Adenoviruses"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3435",
+              "description": "QUINOLINE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3440",
+              "description": "ENTEROVIRUSES"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3450",
+              "description": "NOROVIRUSES"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "3500",
+              "description": "Microsporidia"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4000",
+              "description": "Gross Alpha, Excl. Radon and U"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4002",
+              "description": "Gross Alpha, Incl. Radon and U"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4004",
+              "description": "Radon"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4006",
+              "description": "Combined Uranium"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4007",
+              "description": "Uranium-234"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4008",
+              "description": "Uranium-235"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4009",
+              "description": "Uranium-238"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4010",
+              "description": "Combined Radium (-226 and -228)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4012",
+              "description": "Photon Emitters"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4020",
+              "description": "Radium-226"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4030",
+              "description": "Radium-228"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4040",
+              "description": "Alpha, Dissolved"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4041",
+              "description": "Alpha, Suspended"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4042",
+              "description": "Beta, Dissolved"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4043",
+              "description": "Beta, Suspended"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4044",
+              "description": "Potassium-40, Total"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4100",
+              "description": "Gross Beta Particle Activity"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4101",
+              "description": "ManMade Beta Particle and Photon Emitter"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4102",
+              "description": "Tritium"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4104",
+              "description": "4-BERYLLIUM-7"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4106",
+              "description": "4-BERYLLIUM-10"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4108",
+              "description": "6-CARBON-14"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4109",
+              "description": "Gross Alpha Particle Activity"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4110",
+              "description": "11-SODIUM-22"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4112",
+              "description": "15-PHOSPHORUS-32"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4114",
+              "description": "16-SULFUR-35"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4116",
+              "description": "17-CHLORINE-36"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4118",
+              "description": "20-CALCIUM-45"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4120",
+              "description": "20-CALCIUM-47"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4122",
+              "description": "21-SCANDIUM-46"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4124",
+              "description": "21-SCANDIUM-47"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4126",
+              "description": "21-SCANDIUM-48"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4128",
+              "description": "23-VANADIUM-48"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4130",
+              "description": "24-CHROMIUM-51"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4132",
+              "description": "25-MANGANESE-54"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4134",
+              "description": "26-IRON-55"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4136",
+              "description": "26-IRON-59"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4138",
+              "description": "27-COBALT-57"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4140",
+              "description": "27-COBALT-58"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4142",
+              "description": "27-COBALT-60"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4144",
+              "description": "28-NICKEL-59"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4146",
+              "description": "28-NICKEL-63"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4148",
+              "description": "30-ZINC-65"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4150",
+              "description": "32-GERANIUM-71"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4152",
+              "description": "33-ARSENIC-73"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4154",
+              "description": "33-ARSENIC-74"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4156",
+              "description": "33-ARSENIC-76"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4158",
+              "description": "33-ARSENIC-77"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4160",
+              "description": "34-SELENIUM-75"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4162",
+              "description": "34-SELENIUM-79"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4164",
+              "description": "35-BROMIDE-82"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4166",
+              "description": "37-RUBIDIUM-86"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4168",
+              "description": "37-RUBIDIUM-87"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4170",
+              "description": "38-STRONTIUM-85"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4172",
+              "description": "38-STRONTIUM-89"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4174",
+              "description": "38-STRONTIUM-90"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4176",
+              "description": "39-YTTRIUM-90"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4178",
+              "description": "39-YTTRIUM-91"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4180",
+              "description": "39-YTTRIUM-91M"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4182",
+              "description": "40-ZIRCONIUM-93"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4184",
+              "description": "40-ZIRCONIUM-95"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4186",
+              "description": "41-NIOBIUM-93"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4188",
+              "description": "41-NIOBIUM-95"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4190",
+              "description": "42-MOLYBDENUM-93"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4192",
+              "description": "42-MOLYBDENUM-99"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4194",
+              "description": "43-TECHNETIUM-96"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4196",
+              "description": "43-TECHNETIUM-97M"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4198",
+              "description": "43-TECHNETIUM-97"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4200",
+              "description": "43-TECHNETIUM-99"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4202",
+              "description": "43-TECHNETIUM-99M"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4204",
+              "description": "44-RUTHENIUM-97"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4206",
+              "description": "44-RUTHENIUM-103"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4208",
+              "description": "44-RUTHENIUM-106"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4210",
+              "description": "45-RHODIUM-105"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4212",
+              "description": "46-PALLADIUM-103"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4214",
+              "description": "46-PALLADIUM-107"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4216",
+              "description": "47-SILVER-105M"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4218",
+              "description": "47-SILVER-110M"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4220",
+              "description": "47-SILVER-110"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4222",
+              "description": "47-SILVER-111"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4224",
+              "description": "48-CADMIUM-109"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4226",
+              "description": "48-CADMIUM-113M"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4228",
+              "description": "48-Cadmium-115M"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4230",
+              "description": "48-CADMIUM-115"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4232",
+              "description": "49-INDIUM-115"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4234",
+              "description": "50-TIN-113"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4236",
+              "description": "50-TIN-123"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4238",
+              "description": "50-TIN-125"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4240",
+              "description": "51-ANTIMONY-122"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4242",
+              "description": "51-ANTIMONY-124"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4244",
+              "description": "51-ANTIMONY-125"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4246",
+              "description": "51-ANTIMONY-127"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4248",
+              "description": "52-TELLURIUM-125M"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4250",
+              "description": "52-Tellurium-127M"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4252",
+              "description": "52-TELLURIUM-127"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4254",
+              "description": "52-Tellurium-129M"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4256",
+              "description": "52-TELLURIUM-129"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4258",
+              "description": "52-TELLURIUM-132"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4260",
+              "description": "53-IODINE-126"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4262",
+              "description": "53-IODINE-129"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4264",
+              "description": "53-IODINE-131"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4266",
+              "description": "55-CESIUM-131"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4270",
+              "description": "55-CESIUM-134"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4272",
+              "description": "55-CESIUM-135"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4274",
+              "description": "55-CESIUM-136"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4276",
+              "description": "55-CESIUM-137"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4278",
+              "description": "56-BARIUM-140"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4280",
+              "description": "57-LANTHANUM-140"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4282",
+              "description": "58-CERIUM-141"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4284",
+              "description": "58-CERIUM-143"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4286",
+              "description": "58-CERIUM-144"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4288",
+              "description": "59-PRASEODYMIUM-143"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4290",
+              "description": "60-NEODYMIUM-147"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4292",
+              "description": "61-PROMETHIUM-147"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4294",
+              "description": "61-PROMETHIUM-148"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4296",
+              "description": "61-Promethium-148M"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4298",
+              "description": "61-PROMETHIUM-149"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4300",
+              "description": "62-SAMARIUM-151"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4302",
+              "description": "62-SAMARIUM-153"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4304",
+              "description": "63-EUROPIUM-152"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4306",
+              "description": "63-EUROPIUM-154"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4308",
+              "description": "63-EUROPIUM-155"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4310",
+              "description": "63-EUROPIUM-156"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4312",
+              "description": "64-GADOLIUM-153"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4314",
+              "description": "65-TERBIUM-160"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4316",
+              "description": "66-DYSPROSIUM-166"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4318",
+              "description": "67-HOLMIUM-166"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4320",
+              "description": "67-Holmium-166M"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4322",
+              "description": "68-ERBIUM-169"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4324",
+              "description": "69-THULIUM-170"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4326",
+              "description": "69-THULIUM-171"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4328",
+              "description": "70-YTTERBIUM-175"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4330",
+              "description": "71-LUTETIUM-177"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4332",
+              "description": "72-HAFNIUM-181"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4334",
+              "description": "73-TANTALUM-182"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4336",
+              "description": "74-TUNGSTEN-181"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4338",
+              "description": "74-TUNGSTEN-185"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4340",
+              "description": "74-TUNGSTEN-187"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4342",
+              "description": "75-RHENIUM-183"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4344",
+              "description": "75-RHENIUM-186"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4346",
+              "description": "75-RHENIUM-187"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4348",
+              "description": "76-OSMIUM-185"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4350",
+              "description": "76-OSMIUM-191"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4352",
+              "description": "76-OSMIUM-193"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4354",
+              "description": "77-IRIDIUM-190"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4356",
+              "description": "77-IRIDIUM-192"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4358",
+              "description": "78-PLATINUM-191"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4360",
+              "description": "78-Platinum-193"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4362",
+              "description": "78-Platinum-193M"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4364",
+              "description": "79-GOLD-196"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4366",
+              "description": "79-GOLD-198"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4368",
+              "description": "81-THALLIUM-204"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4370",
+              "description": "82-LEAD-203"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4372",
+              "description": "82-LEAD-210"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4374",
+              "description": "83-BISMUTH-206"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4376",
+              "description": "83-BISMUTH-207"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4378",
+              "description": "83-BISMUTH-210"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4380",
+              "description": "84-POLONIUM-210"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4382",
+              "description": "91-PROTACTINIUM-233"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4550",
+              "description": "CYCLOATE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "4999",
+              "description": "Note:  (Reserved by MSIS)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "5000",
+              "description": "Lead and Copper Rule"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "5200",
+              "description": "LEAD AND COPPER RULE REVISIONS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "5400",
+              "description": "LEAD AND COPPER RULE IMPROVEMENTS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "6440",
+              "description": "NAPROPAMIDE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "6650",
+              "description": "PRONAMIDE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "7000",
+              "description": "Consumer Confidence Rule"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "7003",
+              "description": "CONSUMER CONFIDENCE RULE 3"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "7035",
+              "description": "AMETRYN"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "7060",
+              "description": "ATRATON"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "7230",
+              "description": "CARBOXIN"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "7240",
+              "description": "ALPHA-CHLORDANE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "7245",
+              "description": "GAMMA-CHLORDANE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "7260",
+              "description": "CHLOROBENZILATE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "7265",
+              "description": "CHLORONEB"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "7275",
+              "description": "CHLOROPROPHAM"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "7500",
+              "description": "Public Notice"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "7570",
+              "description": "ETHOPROPHOS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "7575",
+              "description": "ETRIDIAZOLE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "7585",
+              "description": "FERNAMIPHOS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "7590",
+              "description": "FENARIMOL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "7635",
+              "description": "FLURIDONE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "7705",
+              "description": "HEXAZINONE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "7785",
+              "description": "MERPHOS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "7820",
+              "description": "METHYL PARAXON"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "7850",
+              "description": "MEVINPHOS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "7930",
+              "description": "NORFLURAZON"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8000",
+              "description": "Revised Total Coliform Rule"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8040",
+              "description": "PROMETRYN"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8130",
+              "description": "SIMETRYN"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8140",
+              "description": "STIROFOS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8195",
+              "description": "TERBUTRYN"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8255",
+              "description": "TRIADIMEFON"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8285",
+              "description": "TRICYCLAZOLE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8320",
+              "description": "VERNOLATE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8402",
+              "description": "ACETAMINOPHEN"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8404",
+              "description": "TERTIARY BUTYL ALCOHOL (TBA)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8405",
+              "description": "N-NITROSOMORPHOLINE (NMOR)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8406",
+              "description": "N-NITROSOMETHYLETHYLAMINE (NMEA)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8407",
+              "description": "N-NITROSOPIPERIDINE (NPIP)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8408",
+              "description": "N-NITROSODIETHYLAMINE (NDEA)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8409",
+              "description": "N-NITROSOPYRROLIDINE (NPYR)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8410",
+              "description": "N-NITROSODI-N-BUTYLAMINE (NDBA)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8411",
+              "description": "2,4,6-TRINITROTOLUENE (TNT)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8412",
+              "description": "CAFFEINE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8413",
+              "description": "CYCLOTETRAMETHYLENETETRANITRAMINE (HMX)"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8414",
+              "description": "GEMFIBROZIL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8610",
+              "description": "DICHLOROVOS"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8901",
+              "description": "TRICLOSAN"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8915",
+              "description": "2-CHLOROBIPHENYL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8920",
+              "description": "2,3-DICHLOROBIPHENYL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8940",
+              "description": "2,4,5-TRICHLOROBIPHENYL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8947",
+              "description": "2,2,4,4-TETRACHLOROBIPHENYL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "8977",
+              "description": "2,2,3,4,6-PENTACHLOROBIPHENYL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "9042",
+              "description": "2,2,4,4,5,6-HEXACHLOROBIPHENYL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "9067",
+              "description": "2,2,3,3,4,4,6-HEPTACHLOROBIPHENYL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "9092",
+              "description": "2,2,3,3,4,5,6,6-OCTACHLORPBIPHENYL"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "9339",
+              "description": "CHLORODIBROMOACETIC ACID"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "9535",
+              "description": "BROMODICHLOROACETIC ACID"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "9536",
+              "description": "DIBROMOCHLOROACETIC ACID"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "9537",
+              "description": "PEBULATE"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "9639",
+              "description": "TRIBROMOACETIC ACID"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "9999",
+              "description": "BENEZENE 2"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "CU90",
+              "description": "COPPER SUMMARY"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "NULL",
+              "description": "Not applicable"
+            },
+            {
+              "type": "CONTAMINANT_CODE",
+              "code": "PB90",
+              "description": "LEAD SUMMARY"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "110",
+              "description": "Total Coliform Rule"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "111",
+              "description": "Revised Total Coliform Rule"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "121",
+              "description": "Surface Water Treatment Rule"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "122",
+              "description": "Interim and Long Term 1 Enhanced Surface Water Treatment Rule"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "123",
+              "description": "Long Term 2 Enhanced Surface Water Treatment Rule"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "130",
+              "description": "Filter Backwash Rule"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "140",
+              "description": "Ground Water Rule"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "210",
+              "description": "Stage 1 Disinfectants and Disinfection Byproducts Rule"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "220",
+              "description": "Stage 2 Disinfectants and Disinfection Byproducts Rule"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "230",
+              "description": "Former Total Trihalomethane Rule"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "310",
+              "description": "Volatile Organic Chemicals"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "320",
+              "description": "Synthetic Organic Chemicals"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "331",
+              "description": "Nitrate Rule"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "332",
+              "description": "Arsenic Rule"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "333",
+              "description": "Inorganic Chemicals"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "340",
+              "description": "Radionuclides and Revised Rad Rule"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "350",
+              "description": "Lead and Copper Rule"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "351",
+              "description": "Lead and Copper Rule Revisions"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "352",
+              "description": "Lead and Copper Rule Improvements"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "360",
+              "description": "PFAS Rule"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "410",
+              "description": "Public Notice Rule and Revised PN Rule"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "420",
+              "description": "Consumer Confidence Rule"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "430",
+              "description": "Miscellaneous Other Rules"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "500",
+              "description": "Not Federally Regulated"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "611",
+              "description": "Unregulated Contaminant Monitoring 1"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "612",
+              "description": "Unregulated Contaminant Monitoring 2"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "613",
+              "description": "Unregulated Contaminant Monitoring 3"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "614",
+              "description": "Unregulated Contaminant Monitoring 4"
+            },
+            {
+              "type": "RULE_CODE",
+              "code": "615",
+              "description": "Unregulated Contaminant Monitoring 5"
+            },
+            {
+              "type": "VIOLATION_CATEGORY_CODE",
+              "code": "MCL",
+              "description": "Maximum Contaminant Level Violation"
+            },
+            {
+              "type": "VIOLATION_CATEGORY_CODE",
+              "code": "MON",
+              "description": "Monitoring Violation"
+            },
+            {
+              "type": "VIOLATION_CATEGORY_CODE",
+              "code": "MR",
+              "description": "Monitoring and Reporting"
+            },
+            {
+              "type": "VIOLATION_CATEGORY_CODE",
+              "code": "MRDL",
+              "description": "Maximum Residual Disinfectant Level"
+            },
+            {
+              "type": "VIOLATION_CATEGORY_CODE",
+              "code": "Other",
+              "description": "Other Violation"
+            },
+            {
+              "type": "VIOLATION_CATEGORY_CODE",
+              "code": "RPT",
+              "description": "Reporting Violation"
+            },
+            {
+              "type": "VIOLATION_CATEGORY_CODE",
+              "code": "TT",
+              "description": "Treatment Technique Violation"
+            }
+          ],
+          "evidence_url": "/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E7",
           "original_sources": [
             "https://echo.epa.gov/tools/data-downloads/sdwa-download-summary",
             "https://echo.epa.gov/files/echodownloads/SDWA_latest_downloads.zip"
           ]
         },
-        "started_at": "2026-11-10T21:42:40.887145+00:00",
-        "finished_at": "2026-11-10T21:42:40.890184+00:00",
-        "evidence_id": "E6"
+        "started_at": "2026-11-17T16:29:30.368156+00:00",
+        "finished_at": "2026-11-17T16:29:30.371551+00:00",
+        "evidence_id": "E7"
       },
       {
         "agent": "Researcher 1 · measurements",
@@ -10541,24 +15136,24 @@
             "Enforcement actions are regulatory records, not resident complaints. More actions is not by itself better or worse maintenance.",
             "Only active community water systems are included; private wells and non-community systems are outside this build."
           ],
-          "evidence_url": "/evidence/60560ed6-829c-4f82-94e4-42e3fae2fcc4/E7",
+          "evidence_url": "/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E8",
           "original_sources": [
             "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule",
             "https://echo.epa.gov/tools/data-downloads/sdwa-download-summary",
             "https://echo.epa.gov/help/sdwa-faqs"
           ]
         },
-        "started_at": "2026-11-10T21:42:41.354568+00:00",
-        "finished_at": "2026-11-10T21:42:41.355389+00:00",
-        "evidence_id": "E7"
+        "started_at": "2026-11-17T16:29:30.581906+00:00",
+        "finished_at": "2026-11-17T16:29:30.584765+00:00",
+        "evidence_id": "E8"
       },
       {
         "agent": "Researcher 2 · compliance",
         "name": "get_enforcement",
         "args": {
-          "end": "2025-12-31",
+          "start": "2021-01-01",
           "pwsid": "MA3035000",
-          "start": "2021-01-01"
+          "end": "2025-12-31"
         },
         "result": {
           "provider": {
@@ -10590,15 +15185,563 @@
           "actions": [],
           "truncated": false,
           "note": "Actions are deduplicated by system + enforcement ID for totals; one action may link to several violations. Follow-up includes latest recorded actions, even after the selected cohort window. Delay measures are descriptive, not regulatory timeliness judgments. Resolved status alone is not counted as explicit return to compliance.",
-          "evidence_url": "/evidence/60560ed6-829c-4f82-94e4-42e3fae2fcc4/E8",
+          "evidence_url": "/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E9",
           "original_sources": [
             "https://echo.epa.gov/tools/data-downloads/sdwa-download-summary",
             "https://echo.epa.gov/files/echodownloads/SDWA_latest_downloads.zip"
           ]
         },
-        "started_at": "2026-11-10T21:42:41.668467+00:00",
-        "finished_at": "2026-11-10T21:42:41.670024+00:00",
-        "evidence_id": "E8"
+        "started_at": "2026-11-17T16:29:30.924762+00:00",
+        "finished_at": "2026-11-17T16:29:30.929065+00:00",
+        "evidence_id": "E9"
+      },
+      {
+        "agent": "Researcher 3 · enforcement",
+        "name": "get_measurements",
+        "args": {
+          "pwsid": "MA3035000"
+        },
+        "result": {
+          "provider": {
+            "pwsid": "MA3035000",
+            "name": "BOSTON WATER AND SEWER COMMISSION (MWRA)",
+            "state": "MA",
+            "population": 675647,
+            "source": "SWP",
+            "snapshot": "2026Q3"
+          },
+          "source": "https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule",
+          "table": "UCMR5_All.txt / samples",
+          "results": [
+            {
+              "contaminant": "11Cl-PF3OUdS",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.005,
+              "maximum_reporting_limit": 0.005
+            },
+            {
+              "contaminant": "4:2 FTS",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.003,
+              "maximum_reporting_limit": 0.003
+            },
+            {
+              "contaminant": "6:2 FTS",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.005,
+              "maximum_reporting_limit": 0.005
+            },
+            {
+              "contaminant": "8:2 FTS",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.005,
+              "maximum_reporting_limit": 0.005
+            },
+            {
+              "contaminant": "9Cl-PF3ONS",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.002,
+              "maximum_reporting_limit": 0.002
+            },
+            {
+              "contaminant": "ADONA",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.003,
+              "maximum_reporting_limit": 0.003
+            },
+            {
+              "contaminant": "HFPO-DA",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.005,
+              "maximum_reporting_limit": 0.005
+            },
+            {
+              "contaminant": "NEtFOSAA",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.005,
+              "maximum_reporting_limit": 0.005
+            },
+            {
+              "contaminant": "NFDHA",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.02,
+              "maximum_reporting_limit": 0.02
+            },
+            {
+              "contaminant": "NMeFOSAA",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.006,
+              "maximum_reporting_limit": 0.006
+            },
+            {
+              "contaminant": "PFBA",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.005,
+              "maximum_reporting_limit": 0.005
+            },
+            {
+              "contaminant": "PFBS",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.003,
+              "maximum_reporting_limit": 0.003
+            },
+            {
+              "contaminant": "PFDA",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.003,
+              "maximum_reporting_limit": 0.003
+            },
+            {
+              "contaminant": "PFDoA",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.003,
+              "maximum_reporting_limit": 0.003
+            },
+            {
+              "contaminant": "PFEESA",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.003,
+              "maximum_reporting_limit": 0.003
+            },
+            {
+              "contaminant": "PFHpA",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.003,
+              "maximum_reporting_limit": 0.003
+            },
+            {
+              "contaminant": "PFHpS",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.003,
+              "maximum_reporting_limit": 0.003
+            },
+            {
+              "contaminant": "PFHxA",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.003,
+              "maximum_reporting_limit": 0.003
+            },
+            {
+              "contaminant": "PFHxS",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.003,
+              "maximum_reporting_limit": 0.003
+            },
+            {
+              "contaminant": "PFMBA",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.003,
+              "maximum_reporting_limit": 0.003
+            },
+            {
+              "contaminant": "PFMPA",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.004,
+              "maximum_reporting_limit": 0.004
+            },
+            {
+              "contaminant": "PFNA",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.004,
+              "maximum_reporting_limit": 0.004
+            },
+            {
+              "contaminant": "PFOA",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.004,
+              "maximum_reporting_limit": 0.004
+            },
+            {
+              "contaminant": "PFOS",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.004,
+              "maximum_reporting_limit": 0.004
+            },
+            {
+              "contaminant": "PFPeA",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.003,
+              "maximum_reporting_limit": 0.003
+            },
+            {
+              "contaminant": "PFPeS",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.004,
+              "maximum_reporting_limit": 0.004
+            },
+            {
+              "contaminant": "PFTA",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.008,
+              "maximum_reporting_limit": 0.008
+            },
+            {
+              "contaminant": "PFTrDA",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.007,
+              "maximum_reporting_limit": 0.007
+            },
+            {
+              "contaminant": "PFUnA",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 0.002,
+              "maximum_reporting_limit": 0.002
+            },
+            {
+              "contaminant": "lithium",
+              "units": "µg/L",
+              "analytical_results": 4,
+              "below_reporting_limit": 4,
+              "quantified_results": 0,
+              "first_sample": "2024-01-10",
+              "last_sample": "2024-10-22",
+              "maximum_quantified": null,
+              "minimum_reporting_limit": 9.0,
+              "maximum_reporting_limit": 9.0
+            }
+          ],
+          "example_records": [
+            {
+              "pwsid": "MA3035000",
+              "facility": "00001",
+              "point": "EP001",
+              "sample_id": "35914083001SE4",
+              "date": "2024-10-22",
+              "contaminant": "11Cl-PF3OUdS",
+              "sign": "<",
+              "value": null,
+              "mrl": 0.005,
+              "units": "µg/L",
+              "method": "EPA 533"
+            },
+            {
+              "pwsid": "MA3035000",
+              "facility": "00001",
+              "point": "EP001",
+              "sample_id": "35914083001SE4",
+              "date": "2024-10-22",
+              "contaminant": "4:2 FTS",
+              "sign": "<",
+              "value": null,
+              "mrl": 0.003,
+              "units": "µg/L",
+              "method": "EPA 533"
+            },
+            {
+              "pwsid": "MA3035000",
+              "facility": "00001",
+              "point": "EP001",
+              "sample_id": "35914083001SE4",
+              "date": "2024-10-22",
+              "contaminant": "6:2 FTS",
+              "sign": "<",
+              "value": null,
+              "mrl": 0.005,
+              "units": "µg/L",
+              "method": "EPA 533"
+            },
+            {
+              "pwsid": "MA3035000",
+              "facility": "00001",
+              "point": "EP001",
+              "sample_id": "35914083001SE4",
+              "date": "2024-10-22",
+              "contaminant": "8:2 FTS",
+              "sign": "<",
+              "value": null,
+              "mrl": 0.005,
+              "units": "µg/L",
+              "method": "EPA 533"
+            },
+            {
+              "pwsid": "MA3035000",
+              "facility": "00001",
+              "point": "EP001",
+              "sample_id": "35914083001SE4",
+              "date": "2024-10-22",
+              "contaminant": "9Cl-PF3ONS",
+              "sign": "<",
+              "value": null,
+              "mrl": 0.002,
+              "units": "µg/L",
+              "method": "EPA 533"
+            },
+            {
+              "pwsid": "MA3035000",
+              "facility": "00001",
+              "point": "EP001",
+              "sample_id": "35914083001SE4",
+              "date": "2024-10-22",
+              "contaminant": "ADONA",
+              "sign": "<",
+              "value": null,
+              "mrl": 0.003,
+              "units": "µg/L",
+              "method": "EPA 533"
+            },
+            {
+              "pwsid": "MA3035000",
+              "facility": "00001",
+              "point": "EP001",
+              "sample_id": "35914083001SE4",
+              "date": "2024-10-22",
+              "contaminant": "HFPO-DA",
+              "sign": "<",
+              "value": null,
+              "mrl": 0.005,
+              "units": "µg/L",
+              "method": "EPA 533"
+            },
+            {
+              "pwsid": "MA3035000",
+              "facility": "00001",
+              "point": "EP001",
+              "sample_id": "35914083001SE4",
+              "date": "2024-10-22",
+              "contaminant": "NEtFOSAA",
+              "sign": "<",
+              "value": null,
+              "mrl": 0.005,
+              "units": "µg/L",
+              "method": "EPA 537.1"
+            },
+            {
+              "pwsid": "MA3035000",
+              "facility": "00001",
+              "point": "EP001",
+              "sample_id": "35914083001SE4",
+              "date": "2024-10-22",
+              "contaminant": "NFDHA",
+              "sign": "<",
+              "value": null,
+              "mrl": 0.02,
+              "units": "µg/L",
+              "method": "EPA 533"
+            },
+            {
+              "pwsid": "MA3035000",
+              "facility": "00001",
+              "point": "EP001",
+              "sample_id": "35914083001SE4",
+              "date": "2024-10-22",
+              "contaminant": "NMeFOSAA",
+              "sign": "<",
+              "value": null,
+              "mrl": 0.006,
+              "units": "µg/L",
+              "method": "EPA 537.1"
+            },
+            {
+              "pwsid": "MA3035000",
+              "facility": "00001",
+              "point": "EP001",
+              "sample_id": "35914083001SE4",
+              "date": "2024-10-22",
+              "contaminant": "PFBA",
+              "sign": "<",
+              "value": null,
+              "mrl": 0.005,
+              "units": "µg/L",
+              "method": "EPA 533"
+            },
+            {
+              "pwsid": "MA3035000",
+              "facility": "00001",
+              "point": "EP001",
+              "sample_id": "35914083001SE4",
+              "date": "2024-10-22",
+              "contaminant": "PFBS",
+              "sign": "<",
+              "value": null,
+              "mrl": 0.003,
+              "units": "µg/L",
+              "method": "EPA 533"
+            }
+          ],
+          "note": "All available UCMR 5 sampling dates shown independently of the compliance window. Result counts are analytical results, not people or independent household tests. Empty results mean no matching UCMR 5 records. No regulatory threshold or household-safety rating is inferred.",
+          "evidence_url": "/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E10",
+          "original_sources": [
+            "https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule",
+            "https://www.epa.gov/system/files/other-files/2023-08/ucmr5-occurrence-data.zip"
+          ]
+        },
+        "started_at": "2026-11-17T16:29:31.492471+00:00",
+        "finished_at": "2026-11-17T16:29:31.495121+00:00",
+        "evidence_id": "E10"
       },
       {
         "agent": "Researcher 2 · compliance",
@@ -11138,15 +16281,15 @@
             }
           ],
           "note": "All available UCMR 5 sampling dates shown independently of the compliance window. Result counts are analytical results, not people or independent household tests. Empty results mean no matching UCMR 5 records. No regulatory threshold or household-safety rating is inferred.",
-          "evidence_url": "/evidence/60560ed6-829c-4f82-94e4-42e3fae2fcc4/E9",
+          "evidence_url": "/evidence/0b19b869-f552-42b9-ba61-b945129a3bd9/E11",
           "original_sources": [
             "https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule",
             "https://www.epa.gov/system/files/other-files/2023-08/ucmr5-occurrence-data.zip"
           ]
         },
-        "started_at": "2026-11-10T21:42:42.659690+00:00",
-        "finished_at": "2026-11-10T21:42:42.661126+00:00",
-        "evidence_id": "E9"
+        "started_at": "2026-11-17T16:29:31.903916+00:00",
+        "finished_at": "2026-11-17T16:29:31.908540+00:00",
+        "evidence_id": "E11"
       },
       {
         "agent": "Lead",
@@ -11156,16 +16299,12 @@
           "tasks": []
         },
         "result": {
-          "gaps": [
-            "SDWIS/ECHO database records are subject to reporting lags and represent quarterly snapshots rather than real-time water safety.",
-            "The absence of regulatory violations does not guarantee the absence of all emerging or unregulated contaminants not covered by current standards.",
-            "System-wide compliance data does not capture localized water quality degradation or lead leaching within individual household premise plumbing."
-          ],
+          "gaps": [],
           "fresh_contexts": true,
           "parallel": true
         },
-        "started_at": "2026-11-10T21:42:51.231784+00:00",
-        "finished_at": "2026-11-10T21:42:51.231790+00:00"
+        "started_at": "2026-11-17T16:29:38.645059+00:00",
+        "finished_at": "2026-11-17T16:29:38.645076+00:00"
       },
       {
         "agent": "Writer",
@@ -11181,11 +16320,13 @@
             "E6",
             "E7",
             "E8",
-            "E9"
+            "E9",
+            "E10",
+            "E11"
           ]
         },
-        "started_at": "2026-11-10T21:43:03.784330+00:00",
-        "finished_at": "2026-11-10T21:43:03.784335+00:00"
+        "started_at": "2026-11-17T16:29:52.639628+00:00",
+        "finished_at": "2026-11-17T16:29:52.639650+00:00"
       }
     ]
   },

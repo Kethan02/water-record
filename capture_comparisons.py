@@ -1,8 +1,10 @@
 """Capture genuine, same-model baseline and /chat answers for the README."""
 import asyncio
+import argparse
 import json
 import hashlib
 import re
+import time
 from datetime import datetime,timezone
 from pathlib import Path
 from app import ChatRequest,chat,complete,MODEL,RESEARCHER_MODEL
@@ -18,7 +20,7 @@ CASES=[
 def app_code_hash():
     return hashlib.sha256((HERE / 'app.py').read_bytes() + (HERE / 'data_tools.py').read_bytes()).hexdigest()
 
-async def main():
+async def main(force=False):
     folder=HERE/'reports'; folder.mkdir(exist_ok=True)
     code_hash=app_code_hash()
     for name,pwsid,question in CASES:
@@ -26,7 +28,7 @@ async def main():
         existing={}
         if path.exists():
             existing=json.loads(path.read_text())
-            if (existing.get('status') == 'complete' and existing.get('model') == MODEL
+            if (not force and existing.get('status') == 'complete' and existing.get('model') == MODEL
                     and existing.get('code_sha256') == code_hash and existing.get('question') == question):
                 print('Already captured', name, flush=True)
                 continue
@@ -41,7 +43,11 @@ async def main():
                 baseline=await complete([{'role':'user','content':question}],model=MODEL)
                 record['baseline']=baseline.content;record['baseline_captured_at_utc']=record['captured_at_utc']
             print('Baseline captured:',name,flush=True)
-            agent=await chat(ChatRequest(message=question))
+            started = time.perf_counter()
+            try:
+                agent = await asyncio.wait_for(chat(ChatRequest(message=question)), timeout=295)
+            finally:
+                record['agent_elapsed_seconds'] = round(time.perf_counter() - started, 2)
             record['agent']=agent.model_dump()
             successful={t['name'] for t in agent.tool_calls if isinstance(t['result'],dict) and not t['result'].get('error')}
             record['status']='complete' if {'citation_validation','get_compliance','get_enforcement','get_measurements'}<=successful and 'run_error' not in successful else 'incomplete'
@@ -52,7 +58,7 @@ async def main():
             print(name, record['status'], 'during refresh; kept the previous complete comparison', flush=True)
             continue
         path.write_text(json.dumps(record,indent=2,ensure_ascii=False))
-        print(name,record['status'],flush=True)
+        print(name,record['status'],record.get('agent_elapsed_seconds'),'seconds',flush=True)
     inject_readme()
 
 def expected_answer(evidence):
@@ -107,13 +113,15 @@ def inject_readme():
         baseline = report.get('baseline', 'No baseline returned.')
         status = '' if report.get('status') == 'complete' else '\n\n*This comparison is incomplete.*'
         agent_label = 'WaterRecord answer' if report.get('code_sha256') == code_hash else 'WaterRecord answer (earlier capture)'
+        elapsed = report.get('agent_elapsed_seconds')
+        timing = f'\n\nAgent run completed in {elapsed:.2f} seconds.' if elapsed is not None else ''
         chunks.append(f'''### {number}. {name.title()} ({pwsid})
 
 > {question}
 
 {expected_answer(report['expected_evidence'])}
 
-Sources for `{pwsid}` are `SDWA_VIOLATIONS_ENFORCEMENT.csv` (`violations`, `actions`) and `UCMR5_All.txt` (`samples`).{status}
+Sources for `{pwsid}` are `SDWA_VIOLATIONS_ENFORCEMENT.csv` (`violations`, `actions`) and `UCMR5_All.txt` (`samples`).{status}{timing}
 
 <details>
 <summary>{agent_label}</summary>
@@ -132,4 +140,7 @@ Sources for `{pwsid}` are `SDWA_VIOLATIONS_ENFORCEMENT.csv` (`violations`, `acti
 [Saved answers and evidence trace](reports/{name}.json)''')
     path.write_text(text.split(marker, 1)[0] + '\n\n'.join(chunks) + '\n')
 
-if __name__=='__main__': asyncio.run(main())
+if __name__=='__main__':
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--force', action='store_true', help='Rerun all agent answers, keeping matching baselines.')
+    asyncio.run(main(force=parser.parse_args().force))
