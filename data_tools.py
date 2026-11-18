@@ -18,6 +18,30 @@ STATES=dict(zip((s.lower() for s in STATE_NAMES),STATE_CODES))
 PWSID_PATTERN = r'(?:[A-Za-z]{2}|[0-9]{2})[0-9]{7}'
 ZIP_PATTERN = r'[0-9]{5}(?:-[0-9]{4})?'
 
+def ensure_database():
+    """Ensure the read-only SQLite database is present before serving requests."""
+    path = Path(os.getenv('WATER_DB', str(HERE / 'data' / 'water.sqlite'))).resolve()
+    if path.is_file():
+        return
+
+    bucket_name = os.getenv('WATER_DB_GCS_BUCKET')
+    object_name = os.getenv('WATER_DB_GCS_OBJECT', 'water.sqlite')
+    if not bucket_name:
+        raise RuntimeError(
+            'EPA database is missing. Set WATER_DB_GCS_BUCKET and '
+            'WATER_DB_GCS_OBJECT, or build data/water.sqlite locally.'
+        )
+
+    from google.cloud import storage
+
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix(path.suffix + '.download')
+    try:
+        storage.Client().bucket(bucket_name).blob(object_name).download_to_filename(temporary)
+        temporary.replace(path)
+    finally:
+        temporary.unlink(missing_ok=True)
+
 def connect():
     p=Path(os.getenv('WATER_DB',str(HERE/'data'/'water.sqlite'))).resolve()
     if not p.is_file(): raise ValueError('EPA dataset is not loaded. Run python build_data.py --download.')

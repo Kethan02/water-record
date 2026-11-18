@@ -6,6 +6,7 @@ __pycache__/
 **/__pycache__/
 *.pyc
 data/raw/
+data/*.sqlite
 data/*.building
 tests/
 reports/

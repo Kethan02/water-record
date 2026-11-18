@@ -20,6 +20,9 @@ CASES=[
 def app_code_hash():
     return hashlib.sha256((HERE / 'app.py').read_bytes() + (HERE / 'data_tools.py').read_bytes()).hexdigest()
 
+def normalize_answer(text):
+    return re.sub(r'[^a-z0-9]+', ' ', (text or '').lower()).strip()
+
 async def main(force=False):
     folder=HERE/'reports'; folder.mkdir(exist_ok=True)
     code_hash=app_code_hash()
@@ -49,6 +52,10 @@ async def main(force=False):
             finally:
                 record['agent_elapsed_seconds'] = round(time.perf_counter() - started, 2)
             record['agent']=agent.model_dump()
+            record['baseline_validation']={
+                'request_shape':'one user message; no system prompt; no tools',
+                'normalized_exact_match_with_saved_agent':normalize_answer(record.get('baseline')) == normalize_answer(agent.response),
+            }
             successful={t['name'] for t in agent.tool_calls if isinstance(t['result'],dict) and not t['result'].get('error')}
             record['status']='complete' if {'citation_validation','get_compliance','get_enforcement','get_measurements'}<=successful and 'run_error' not in successful else 'incomplete'
         except Exception as error:
@@ -111,6 +118,8 @@ def inject_readme():
         answer = report.get('agent', {}).get('response', 'No agent answer returned.')
         answer = re.sub(r'\]\(/evidence/[^)]+\)', f'](reports/{name}.json)', answer)
         baseline = report.get('baseline', 'No baseline returned.')
+        matches = report.get('baseline_validation', {}).get('normalized_exact_match_with_saved_agent')
+        comparison = 'different' if matches is False else 'matches' if matches is True else 'not checked'
         status = '' if report.get('status') == 'complete' else '\n\n*This comparison is incomplete.*'
         agent_label = 'WaterRecord answer' if report.get('code_sha256') == code_hash else 'WaterRecord answer (earlier capture)'
         elapsed = report.get('agent_elapsed_seconds')
@@ -131,7 +140,9 @@ Sources for `{pwsid}` are `SDWA_VIOLATIONS_ENFORCEMENT.csv` (`violations`, `acti
 </details>
 
 <details>
-<summary>Same model without tools or a system prompt (unverified)</summary>
+<summary>Plain {report.get('model', 'configured model').split('/')[-1]} baseline — no system prompt or tools; not fact-checked</summary>
+
+*Normalized-text comparison against the saved WaterRecord answer: {comparison}.*
 
 {baseline}
 

@@ -6,7 +6,7 @@ import re
 import time
 import uuid
 from collections import OrderedDict
-from contextlib import suppress
+from contextlib import asynccontextmanager, suppress
 from datetime import date, datetime, timezone
 from pathlib import Path
 
@@ -264,7 +264,12 @@ class ChatResponse(BaseModel):
 
 sessions=OrderedDict()
 evidence_runs=OrderedDict()
-app=FastAPI(title='WaterRecord — Public Water Investigator')
+@asynccontextmanager
+async def lifespan(app):
+    await asyncio.to_thread(data.ensure_database)
+    yield
+
+app=FastAPI(title='WaterRecord — Public Water Investigator', lifespan=lifespan)
 
 @app.get('/evidence/{run_id}/{evidence_id}')
 def evidence_record(run_id:str,evidence_id:str):
