@@ -325,4 +325,4 @@ The Boston Water and Sewer Commission (supplied by MWRA) possesses one of the mo
 
 **Vague query:** “Investigate Springfield.”
 
-**Expected behavior:** WaterRecord asks which state the user means before starting research. In this EPA snapshot it identifies candidates in **CA, FL, GA, IA, IL, KY, MA, MI, MO, NE, NJ, OH, SC, SD, TN, and VT**. The user can then reply with a state, such as “Springfield, Illinois,” and the agent continues with that confirmed location. This avoids guessing which Springfield the user meant.
+**Expected behavior:** WaterRecord asks the user to specify the state before looking up a provider or starting research. For example: “Which Springfield are you referring to? Please specify the state (e.g., Illinois, Missouri, or Massachusetts) so I can locate the correct drinking water records.” The user can then reply with a state, such as “Springfield, Illinois,” and the agent continues with that confirmed location instead of guessing.
