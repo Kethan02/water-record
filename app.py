@@ -28,7 +28,7 @@ MAX_RESEARCHERS=9
 MAX_TOOL_CALLS=8
 
 async def complete(messages,tools=None,json_mode=False,model=None):
-    kwargs={'model':model or MODEL,'messages':messages,'timeout':90,'num_retries':1}
+    kwargs={'model':model or MODEL,'messages':messages,'timeout':90,'num_retries':3}
     if kwargs['model'].startswith('vertex_ai/'):
         kwargs['vertex_location']=os.getenv('VERTEXAI_LOCATION','global')
         project=os.getenv('GOOGLE_CLOUD_PROJECT') or os.getenv('VERTEXAI_PROJECT')
@@ -405,8 +405,13 @@ async def run_chat(req:ChatRequest, run:ResearchRun):
     async with session['lock']:
         try: response=await asyncio.wait_for(handle(req,session,run),timeout=540)
         except Exception as error:
-            run.record('Lead','run_error',{}, {'error_type':type(error).__name__})
-            response=f'The investigation could not finish ({type(error).__name__}). Check model access, configuration, and loaded data, then retry. Any evidence already retrieved appears in the trace; this failure is not a finding about water quality.'
+            error_type=type(error).__name__
+            rate_limited=error_type=='RateLimitError'
+            run.record('Lead','run_error',{}, {'error_type':error_type,'retryable':rate_limited})
+            if rate_limited:
+                response='The model is temporarily rate-limited. Please wait briefly and retry. Any evidence already retrieved appears in the trace; this failure is not a finding about water quality.'
+            else:
+                response=f'The investigation could not finish ({error_type}). Check model access, configuration, and loaded data, then retry. Any evidence already retrieved appears in the trace; this failure is not a finding about water quality.'
         session['history']=(session['history']+[{'role':'user','content':req.message},{'role':'assistant','content':response}])[-8:]
         session['last']=time.monotonic()
     evidence_runs[run.id]=run.evidence
