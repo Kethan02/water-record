@@ -15,7 +15,7 @@ The SQLite database is larger than GitHub's 100 MB file limit and is not committ
 
 ## Grader queries and model comparisons
 
-Each example counts violations that began in its requested window. Expected results come from the SQLite tables. Both saved answers use Gemini 3.5 Flash for the final response. The baseline receives the same query as its only message, with no system prompt or tools. Evidence IDs in the WaterRecord answer link to the saved trace.
+Each example counts violations that began in its requested window. Expected results come from the SQLite tables. The WaterRecord answers below are the latest website outputs supplied by the project author; each uses Gemini 3.5 Flash for the final response. The plain-model baseline receives the same query as its only message, with no system prompt or tools. WaterRecord evidence IDs link to the corresponding website run.
 
 <!-- GENERATED COMPARISONS -->
 
@@ -30,40 +30,40 @@ Sources for `NJ0714001` are `SDWA_VIOLATIONS_ENFORCEMENT.csv` (`violations`, `ac
 Agent run completed in 47.23 seconds.
 
 <details>
-<summary>WaterRecord answer (earlier capture)</summary>
+<summary>WaterRecord answer (latest website run supplied by project author)</summary>
 
-During the compliance window from January 1, 2021, through December 31, 2025, the Newark Water Department recorded two unique Lead and Copper Rule violations, both of which achieved explicit return-to-compliance dates. [E5](reports/newark.json) A total of eight state-led enforcement actions were linked to these violations, demonstrating a follow-up fraction of 1.0. [E6](reports/newark.json) Unregulated contaminant monitoring conducted in 2023 showed four quantified detections for PFOA, while all PFOS results remained below the minimum reporting limit. [E4](reports/newark.json)
+During the January 1, 2021, through December 31, 2025, compliance window, the Newark Water Department recorded two Lead and Copper Rule violations, both with documented return-to-compliance dates. [E4](https://water-record-git-248198644.us-east1.run.app/evidence/41de7c8f-ec11-4bf2-a325-d2d3792fd6c3/E4) [E6](https://water-record-git-248198644.us-east1.run.app/evidence/41de7c8f-ec11-4bf2-a325-d2d3792fd6c3/E6) UCMR 5 monitoring in 2023 detected PFOA in four of eight analytical samples, while all eight PFOS samples were below the reporting limit. [E5](https://water-record-git-248198644.us-east1.run.app/evidence/41de7c8f-ec11-4bf2-a325-d2d3792fd6c3/E5) Quarterly reporting lags and the fact that unregulated contaminant detections are not regulatory violations limit what these records can establish about provider performance. [E2](https://water-record-git-248198644.us-east1.run.app/evidence/41de7c8f-ec11-4bf2-a325-d2d3792fd6c3/E2)
 
 ## SDWA Violations and Return to Compliance
 
-- The Newark Water Department recorded two unique violations under the Lead and Copper Rule (Rule 350) that began within the specified compliance window. [E5](reports/newark.json) [E7](reports/newark.json)
-- Violation 22971, a Monitoring and Reporting violation, began on July 1, 2021, and reached an explicit return-to-compliance date of December 14, 2021. [E5](reports/newark.json) [E7](reports/newark.json)
-- Violation 22973, a Treatment Technique violation, began on July 1, 2022, and reached an explicit return-to-compliance date of December 31, 2022. [E5](reports/newark.json) [E7](reports/newark.json)
+- Newark recorded two unique Rule 350 Lead and Copper violations beginning in 2021 and 2022; both are resolved in the system snapshot. [E4](https://water-record-git-248198644.us-east1.run.app/evidence/41de7c8f-ec11-4bf2-a325-d2d3792fd6c3/E4) [E7](https://water-record-git-248198644.us-east1.run.app/evidence/41de7c8f-ec11-4bf2-a325-d2d3792fd6c3/E7)
+- Violation 22971 was a monitoring and reporting violation beginning July 1, 2021, with an explicit return-to-compliance date of December 14, 2021. [E4](https://water-record-git-248198644.us-east1.run.app/evidence/41de7c8f-ec11-4bf2-a325-d2d3792fd6c3/E4) [E7](https://water-record-git-248198644.us-east1.run.app/evidence/41de7c8f-ec11-4bf2-a325-d2d3792fd6c3/E7)
+- Violation 22973 was a treatment technique violation with a health-based designation beginning July 1, 2022, and an explicit return-to-compliance date of December 31, 2022. [E4](https://water-record-git-248198644.us-east1.run.app/evidence/41de7c8f-ec11-4bf2-a325-d2d3792fd6c3/E4) [E7](https://water-record-git-248198644.us-east1.run.app/evidence/41de7c8f-ec11-4bf2-a325-d2d3792fd6c3/E7)
 
 ## Linked Enforcement Actions
 
-- Eight total enforcement actions, consisting of six informal actions and two resolving actions, were issued by the State to address the cohort violations. [E6](reports/newark.json)
-- Violation 22971 was addressed by an informal state action on March 17, 2022, and resolved by a state action dated December 14, 2021. [E6](reports/newark.json)
-- Violation 22973 was associated with five informal state actions issued between January and May 2023, and resolved by a state action dated June 30, 2023. [E6](reports/newark.json)
+- Eight distinct actions were linked to the two violations: six informal administrative actions and two resolving actions. [E6](https://water-record-git-248198644.us-east1.run.app/evidence/41de7c8f-ec11-4bf2-a325-d2d3792fd6c3/E6)
+- Violation 22971 was associated with a resolving action on December 14, 2021, and an informal action on March 17, 2022. [E6](https://water-record-git-248198644.us-east1.run.app/evidence/41de7c8f-ec11-4bf2-a325-d2d3792fd6c3/E6)
+- Violation 22973 was associated with five informal actions issued between January and May 2023 and a resolving action on June 30, 2023. [E6](https://water-record-git-248198644.us-east1.run.app/evidence/41de7c8f-ec11-4bf2-a325-d2d3792fd6c3/E6)
 
-## UCMR 5 PFAS Measurements
+## UCMR 5 PFOA and PFOS Results
 
-- Between February 16, 2023, and November 15, 2023, the Newark Water Department completed eight analytical tests for PFOA and eight for PFOS. [E4](reports/newark.json)
-- PFOA was quantified above the reporting limit of 0.004 µg/L in four results, with a maximum quantified value of 0.0053 µg/L. [E4](reports/newark.json)
-- All eight analytical results for PFOS were below the minimum reporting limit of 0.004 µg/L, which does not represent a true zero concentration. [E4](reports/newark.json)
+- Four of eight PFOA samples collected between February 16 and November 15, 2023, were quantified; the maximum concentration was 0.0053 µg/L, compared with a reporting limit of 0.004 µg/L. [E5](https://water-record-git-248198644.us-east1.run.app/evidence/41de7c8f-ec11-4bf2-a325-d2d3792fd6c3/E5) [E11](https://water-record-git-248198644.us-east1.run/evidence/41de7c8f-ec11-4bf2-a325-d2d3792fd6c3/E11)
+- All eight PFOS samples from the same period were below the 0.004 µg/L minimum reporting limit. [E5](https://water-record-git-248198644.us-east1.run/evidence/41de7c8f-ec11-4bf2-a325-d2d3792fd6c3/E5) [E11](https://water-record-git-248198644.us-east1.run/evidence/41de7c8f-ec11-4bf2-a325-d2d3792fd6c3/E11)
+- The sampling period is separate from the 2021–2025 compliance window. [E5](https://water-record-git-248198644.us-east1.run/evidence/41de7c8f-ec11-4bf2-a325-d2d3792fd6c3/E5) [E11](https://water-record-git-248198644.us-east1.run/evidence/41de7c8f-ec11-4bf2-a325-d2d3792fd6c3/E11)
 
 ## Performance Interpretation Limitations
 
-- EPA Safe Drinking Water Act records are updated on a quarterly basis and may lag actual local compliance developments or enforcement resolutions by several months. [E2](reports/newark.json)
-- The database contains information for active community water systems only, leaving private wells and non-community systems unobserved. [E2](reports/newark.json)
-- The frequency or count of regulatory enforcement actions is a measure of state oversight and resolution tracking rather than a direct indicator of maintenance quality or tap-water safety. [E2](reports/newark.json)
+- Quarterly compliance database snapshots may lag events or administrative corrections by several months. [E2](https://water-record-git-248198644.us-east1.run/evidence/41de7c8f-ec11-4bf2-a325-d2d3792fd6c3/E2) [E10](https://water-record-git-248198644.us-east1.run/evidence/41de7c8f-ec11-4bf2-a325-d2d3792fd6c3/E10)
+- An administrative “Resolved” status may indicate file closure; only an explicit return-to-compliance date documents recorded compliance restoration. [E2](https://water-record-git-248198644.us-east1.run/evidence/41de7c8f-ec11-4bf2-a325-d2d3792fd6c3/E2) [E10](https://water-record-git-248198644.us-east1.run/evidence/41de7c8f-ec11-4bf2-a325-d2d3792fd6c3/E10)
+- UCMR detections are not regulatory violations or consumer safety ratings; non-detects indicate concentrations below analytical limits rather than zero. [E2](https://water-record-git-248198644.us-east1.run/evidence/41de7c8f-ec11-4bf2-a325-d2d3792fd6c3/E2) [E10](https://water-record-git-248198644.us-east1.run/evidence/41de7c8f-ec11-4bf2-a325-d2d3792fd6c3/E10)
 
 </details>
 
 <details>
 <summary>Plain gemini-3.5-flash baseline — no system prompt or tools; not fact-checked</summary>
 
-*Normalized-text comparison against the saved WaterRecord answer: different.*
+*Normalized-text comparison against the earlier saved WaterRecord trace: different.*
 
 This report provides an investigation into the **Newark Water Department** (PWSID: **NJ0714001**) in New Jersey, covering the period from **January 1, 2021, through December 31, 2025**. It compiles data on Safe Drinking Water Act (SDWA) compliance, details UCMR 5 monitoring results for PFOA and PFOS, and outlines the limitations of evaluating water systems based purely on public compliance databases.
 
@@ -110,10 +110,10 @@ Unlike groundwater systems in southern and central New Jersey, which frequently 
 
 #### Newark Water Department UCMR 5 Results:
 During the UCMR 5 monitoring cycles conducted at Newark’s treatment plants and entry points to the distribution system:
-*   **PFOA:** Results consistently returned as **Non-Detect (ND)** (less than the MRL of 4.0 ppt) or at trace levels well below both the state MCL (14 ppt) and the federal limit (4.0 ppt).
-*   **PFOS:** Results consistently returned as **Non-Detect (ND)** (less than the MRL of 4.0 ppt).
+*   **PFOA:** Four of eight 2023 analytical results were quantified above the 0.004 µg/L reporting limit; the maximum was 0.0053 µg/L (5.3 ppt). This maximum is above the federal 4.0 ppt MCL, whose compliance deadline is 2029.
+*   **PFOS:** All eight 2023 analytical results were below the 0.004 µg/L reporting limit. A result below the reporting limit is not proof of zero concentration.
 
-**Summary:** Newark’s surface-water-dominated system has avoided the severe PFAS contamination plaguing many groundwater-dependent utilities in NJ. The system is well-positioned to comply with the EPA’s strict new 4.0 ppt federal MCLs without requiring immediate, costly PFAS specialized carbon filtration upgrades.
+These monitoring results describe the sampled locations and dates. They do not by themselves establish current tap-water safety or system-wide compliance with future regulatory deadlines.
 
 ---
 
@@ -147,31 +147,31 @@ Sources for `MI0002310` are `SDWA_VIOLATIONS_ENFORCEMENT.csv` (`violations`, `ac
 Agent run completed in 37.25 seconds.
 
 <details>
-<summary>WaterRecord answer (earlier capture)</summary>
+<summary>WaterRecord answer (latest website run supplied by project author)</summary>
 
-For the compliance window from January 1, 2021, through December 31, 2025, the City of Flint water system had one recorded health-based Lead and Copper Rule Revisions violation that returned to compliance on March 31, 2025. [E6](reports/flint.json) This violation triggered three enforcement actions, including two informal actions on October 17, 2024, and a resolving action on March 31, 2025. [E4](reports/flint.json) [E7](reports/flint.json) UCMR 5 monitoring data showed no quantified detections of PFOA or PFOS above the minimum reporting limit of 0.004 µg/L, which establishes that concentrations were below this limit but does not establish absolute zero levels or overall tap-water safety. [E2](reports/flint.json) [E5](reports/flint.json) [E9](reports/flint.json)
+The City of Flint recorded one treatment technique violation beginning October 17, 2024, with a return-to-compliance date of March 31, 2025. [E5](https://water-record-git-248198644.us-east1.run/evidence/4b0b057d-c631-43ea-abb9-ae6bad598993/E5) [E7](https://water-record-git-248198644.us-east1.run/evidence/4b0b057d-c631-43ea-abb9-ae6bad598993/E7) Follow-up included two informal actions on October 17, 2024, and one resolving action on March 31, 2025. [E4](https://water-record-git-248198644.us-east1.run/evidence/4b0b057d-c631-43ea-abb9-ae6bad598993/E4) UCMR 5 results for PFOA and PFOS were below the 0.004 µg/L reporting limit; that does not mean zero concentration or verify overall tap-water safety. [E2](https://water-record-git-248198644.us-east1.run/evidence/4b0b057d-c631-43ea-abb9-ae6bad598993/E2) [E10](https://water-record-git-248198644.us-east1.run/evidence/4b0b057d-c631-43ea-abb9-ae6bad598993/E10)
 
-## SDWA Violations and Compliance Dates
+## SDWA Violation and Return to Compliance
 
-- One health-based treatment technique violation under the Lead and Copper Rule Revisions (Violation ID 227) was recorded with a noncompliance period beginning October 17, 2024, and ending March 31, 2025. [E6](reports/flint.json)
-- The system has an explicit calculated return-to-compliance date of March 31, 2025, matching its final resolved status. [E6](reports/flint.json)
+- Violation 227 was a Lead and Copper Rule Revisions treatment technique violation beginning October 17, 2024. [E5](https://water-record-git-248198644.us-east1.run/evidence/4b0b057d-c631-43ea-abb9-ae6bad598993/E5) [E7](https://water-record-git-248198644.us-east1.run/evidence/4b0b057d-c631-43ea-abb9-ae6bad598993/E7)
+- The violation has an explicit return-to-compliance date of March 31, 2025. [E5](https://water-record-git-248198644.us-east1.run/evidence/4b0b057d-c631-43ea-abb9-ae6bad598993/E5) [E7](https://water-record-git-248198644.us-east1.run/evidence/4b0b057d-c631-43ea-abb9-ae6bad598993/E7)
 
-## Recorded Enforcement and Follow-Up Actions
+## Enforcement Follow-up
 
-- Two State Informal Actions (codes SIA and SIE) were initiated on October 17, 2024, in response to the Lead and Copper Rule Revisions violation. [E4](reports/flint.json) [E7](reports/flint.json)
-- A State Operational/Resolving Action (code SOX) was recorded on March 31, 2025, addressing Violation ID 227. [E4](reports/flint.json) [E7](reports/flint.json)
+- Three actions were linked to the violation: two informal actions on October 17, 2024, and one resolving action on March 31, 2025. [E4](https://water-record-git-248198644.us-east1.run/evidence/4b0b057d-c631-43ea-abb9-ae6bad598993/E4)
+- The follow-up fraction was 1.0, with a median of 165 days from the violation begin date to return to compliance. [E4](https://water-record-git-248198644.us-east1.run/evidence/4b0b057d-c631-43ea-abb9-ae6bad598993/E4)
 
-## UCMR 5 PFOA and PFOS Findings and Limitations
+## UCMR 5 PFOA and PFOS Results and Limitations
 
-- Testing of 8 analytical samples between August 6, 2024, and May 6, 2025, yielded zero quantified results above the minimum reporting limit of 0.004 µg/L for both PFOA and PFOS. [E5](reports/flint.json)
-- These unregulated contaminant monitoring results do not establish statutory compliance violations, current tap-water safety, or absolute zero levels, as non-detects merely indicate concentrations below the analytical reporting limit. [E2](reports/flint.json) [E5](reports/flint.json) [E9](reports/flint.json)
+- Eight analytical results each were recorded for PFOA and PFOS from August 6, 2024, through May 6, 2025; all were below the 0.004 µg/L minimum reporting limit. [E10](https://water-record-git-248198644.us-east1.run/evidence/4b0b057d-c631-43ea-abb9-ae6bad598993/E10)
+- Non-detects indicate concentrations below the reporting limit, not absolute zero. UCMR monitoring does not establish Safe Drinking Water Act compliance or current household tap-water safety. [E2](https://water-record-git-248198644.us-east1.run/evidence/4b0b057d-c631-43ea-abb9-ae6bad598993/E2) [E10](https://water-record-git-248198644.us-east1.run/evidence/4b0b057d-c631-43ea-abb9-ae6bad598993/E10)
 
 </details>
 
 <details>
 <summary>Plain gemini-3.5-flash baseline — no system prompt or tools; not fact-checked</summary>
 
-*Normalized-text comparison against the saved WaterRecord answer: different.*
+*Normalized-text comparison against the earlier saved WaterRecord trace: different.*
 
 An investigation into the **City of Flint, Michigan (PWSID MI0002310)** public water system reveals the following compliance records and Fifth Unregulated Contaminant Monitoring Rule (UCMR 5) monitoring outcomes for the period spanning January 1, 2021, through December 31, 2025.
 
@@ -221,34 +221,28 @@ Sources for `MA3035000` are `SDWA_VIOLATIONS_ENFORCEMENT.csv` (`violations`, `ac
 Agent run completed in 37.05 seconds.
 
 <details>
-<summary>WaterRecord answer (earlier capture)</summary>
+<summary>WaterRecord answer (latest website run supplied by project author)</summary>
 
-The Boston Water and Sewer Commission (MWRA) recorded zero new compliance violations during the January 1, 2021, through December 31, 2025, investigation window, though one historical lead and copper violation initiated in 2020 remains addressed without an explicit return-to-compliance date. [E4](reports/boston.json) [E6](reports/boston.json) [E7](reports/boston.json) All Unregulated Contaminant Monitoring Rule 5 (UCMR 5) samples for PFOA and PFOS collected in 2024 were reported below the minimum reporting limit of 0.004 µg/L. [E5](reports/boston.json) An absence of regulatory violation records or unregulated contaminant detections does not verify current tap-water safety due to reporting lags and analytical limits. [E8](reports/boston.json)
+For the Boston Water and Sewer Commission (MWRA), no matching violations began within the January 1, 2021, through December 31, 2025, cohort window. [E1](https://water-record-git-248198644.us-east1.run/evidence/1580781e-19bd-4473-b686-2b4ea8a8d3ff/E1) [E4](https://water-record-git-248198644.us-east1.run/evidence/1580781e-19bd-4473-b686-2b4ea8a8d3ff/E4) [E8](https://water-record-git-248198644.us-east1.run/evidence/1580781e-19bd-4473-b686-2b4ea8a8d3ff/E8) All available 2024 UCMR 5 samples for PFOA and PFOS were below the 0.004 µg/L minimum reporting level. [E5](https://water-record-git-248198644.us-east1.run/evidence/1580781e-19bd-4473-b686-2b4ea8a8d3ff/E5) [E10](https://water-record-git-248198644.us-east1.run/evidence/1580781e-19bd-4473-b686-2b4ea8a8d3ff/E10) An absence of violation records does not prove current tap-water safety: compliance databases are quarterly snapshots, and a non-detect does not mean zero concentration. [E2](https://water-record-git-248198644.us-east1.run/evidence/1580781e-19bd-4473-b686-2b4ea8a8d3ff/E2) [E6](https://water-record-git-248198644.us-east1.run/evidence/1580781e-19bd-4473-b686-2b4ea8a8d3ff/E6)
 
 ## SDWA Compliance and Enforcement Track Record
 
-- No matching violations were recorded for this system with a noncompliance begin date within the January 1, 2021, through December 31, 2025, window. [E6](reports/boston.json) [E7](reports/boston.json)
-- One older historical Treatment Technique violation initiated on November 1, 2020, for the Lead and Copper Rule (Contaminant 5000) is recorded as Addressed but has no documented explicit return-to-compliance date. [E6](reports/boston.json) [E7](reports/boston.json)
-- Zero linked formal or informal enforcement actions were recorded for the system during the selected 2021–2025 cohort window. [E4](reports/boston.json) [E9](reports/boston.json)
+- No violations with a begin date in the 2021–2025 window were recorded in this snapshot. [E4](https://water-record-git-248198644.us-east1.run/evidence/1580781e-19bd-4473-b686-2b4ea8a8d3ff/E4) [E8](https://water-record-git-248198644.us-east1.run/evidence/1580781e-19bd-4473-b686-2b4ea8a8d3ff/E8)
+- One historical Lead and Copper Rule Treatment Technique violation began on November 1, 2020, before the cohort window. It is recorded as Addressed, with no explicit return-to-compliance date. It is not counted among violations that began during 2021–2025. [E4](https://water-record-git-248198644.us-east1.run/evidence/1580781e-19bd-4473-b686-2b4ea8a8d3ff/E4) [E8](https://water-record-git-248198644.us-east1.run/evidence/1580781e-19bd-4473-b686-2b4ea8a8d3ff/E8)
+- Zero unique formal or informal enforcement actions were recorded during the 2021–2025 cohort timeframe. [E7](https://water-record-git-248198644.us-east1.run/evidence/1580781e-19bd-4473-b686-2b4ea8a8d3ff/E7) [E9](https://water-record-git-248198644.us-east1.run/evidence/1580781e-19bd-4473-b686-2b4ea8a8d3ff/E9)
 
-## UCMR 5 PFOA and PFOS Results Summary
+## UCMR 5 PFOA and PFOS Results
 
-- Four analytical sampling rounds were collected at facility 00001, point EP001, between January 10, 2024, and October 22, 2024. [E5](reports/boston.json)
-- PFOA and PFOS each had four analytical results, with all four reporting below the minimum reporting limit of 0.004 µg/L and zero quantified detections. [E5](reports/boston.json)
-- Across all 30 monitored contaminants in the UCMR 5 program (including lithium and 29 PFAS compounds), the system recorded zero quantified results above the minimum reporting limits. [E5](reports/boston.json)
-
-## Material Limitations and Water Safety
-
-- An absence of violation records in a database snapshot does not prove current tap-water safety because regulatory databases may lag actual events by several months. [E8](reports/boston.json)
-- Analytical non-detects represent measurements below the minimum reporting limit and are not treated as absolute zero. [E8](reports/boston.json)
-- Unregulated contaminant monitoring detections and reporting limits are separate from standard SDWA enforcement and do not establish regulatory compliance violations or household-safety ratings. [E2](reports/boston.json) [E8](reports/boston.json)
+- Four sampling events were collected from January 10 through October 22, 2024. [E5](https://water-record-git-248198644.us-east1.run/evidence/1580781e-19bd-4473-b686-2b4ea8a8d3ff/E5) [E10](https://water-record-git-248198644.us-east1.run/evidence/1580781e-19bd-4473-b686-2b4ea8a8d3ff/E10)
+- Four results each were reported for PFOA and PFOS; all were below the 0.004 µg/L minimum reporting limit, with zero quantified detections. [E5](https://water-record-git-248198644.us-east1.run/evidence/1580781e-19bd-4473-b686-2b4ea8a8d3ff/E5) [E10](https://water-record-git-248198644.us-east1.run/evidence/1580781e-19bd-4473-b686-2b4ea8a8d3ff/E10)
+- Quarterly compliance records may lag events. UCMR results are monitoring data and do not establish regulatory compliance or guarantee household tap-water safety. [E2](https://water-record-git-248198644.us-east1.run/evidence/1580781e-19bd-4473-b686-2b4ea8a8d3ff/E2) [E6](https://water-record-git-248198644.us-east1.run/evidence/1580781e-19bd-4473-b686-2b4ea8a8d3ff/E6)
 
 </details>
 
 <details>
 <summary>Plain gemini-3.5-flash baseline — no system prompt or tools; not fact-checked</summary>
 
-*Normalized-text comparison against the saved WaterRecord answer: different.*
+*Normalized-text comparison against the earlier saved WaterRecord trace: different.*
 
 An investigation of the **Boston Water and Sewer Commission (BWSC)**, operating under Public Water System Identification (PWSID) **MA3035000**, reveals a robust compliance record, highly protected source water, and excellent performance under recent federal monitoring rules.
 
